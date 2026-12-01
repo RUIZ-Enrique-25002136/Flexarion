@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dossier de communication Flexarion : identité, stratégie, analyse SWOT, jeux et réseaux sociaux.">
+  <meta name="theme-color" content="#090909">
+  <title>Dossier de communication — Flexarion</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #090909;
+      --coal: #151515;
+      --bone: #f4f2ed;
+      --ember: #ff5a1f;
+      --muted: #656565;
+      --line: #dedbd4;
+      --paper: #fff;
+      --soft: #f6f4f0;
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #e9e7e2;
+      color: var(--ink);
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    a { color: #b63a0d; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--ember); }
+    img { max-width: 100%; }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      padding: 12px;
+      background: rgba(9, 9, 9, .94);
+      color: var(--bone);
+      backdrop-filter: blur(8px);
+    }
+    .toolbar button, .toolbar a {
+      border: 1px solid rgba(244, 242, 237, .4);
+      border-radius: 999px;
+      padding: 9px 16px;
+      background: transparent;
+      color: var(--bone);
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .toolbar button {
+      border-color: var(--ember);
+      background: var(--ember);
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .document {
+      width: min(100% - 36px, 980px);
+      margin: 32px auto;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 18px 60px rgba(0, 0, 0, .13);
+    }
+    .cover {
+      min-height: 590px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 42px;
+      background: var(--ink);
+      color: var(--bone);
+    }
+    .cover__image {
+      display: block;
+      width: 100%;
+      max-height: 330px;
+      object-fit: cover;
+      border: 1px solid rgba(244, 242, 237, .15);
+    }
+    .cover__eyebrow, .eyebrow, .mono {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: .76rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .cover__eyebrow { color: #c9c5bc; }
+    .cover h1 {
+      max-width: 740px;
+      margin: 24px 0 6px;
+      font-size: clamp(2.6rem, 7vw, 5rem);
+      line-height: .96;
+      letter-spacing: -.055em;
+    }
+    .cover__tagline { color: var(--ember); font-size: 1.35rem; font-weight: 700; }
+    .cover__summary { max-width: 640px; color: #d3d0c9; }
+    .cover__links { display: flex; flex-wrap: wrap; gap: 10px 24px; margin-top: 20px; }
+    .cover__links a { color: var(--bone); }
+    .content { padding: 40px 52px 56px; }
+    .contents {
+      padding: 24px 28px;
+      border-left: 4px solid var(--ember);
+      background: var(--soft);
+    }
+    .contents h2 { margin-top: 0; }
+    .contents ol { columns: 2; padding-left: 22px; }
+    .contents li { break-inside: avoid; margin: 3px 0; }
+    section { margin: 42px 0; }
+    section + section { padding-top: 8px; }
+    h2 {
+      margin: 0 0 16px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.9rem;
+      line-height: 1.15;
+      letter-spacing: -.035em;
+    }
+    h3 { margin: 24px 0 8px; font-size: 1.2rem; line-height: 1.25; }
+    h4 { margin: 0 0 8px; font-size: 1rem; }
+    p { margin: 10px 0; }
+    .lead { font-size: 1.1rem; }
+    .accent { color: var(--ember); }
+    .identity-grid, .game-grid, .persona-grid, .swot-grid, .pillars, .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .fact, .card, .swot-card, .pillar, .metric {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: var(--paper);
+      break-inside: avoid;
+    }
+    .fact strong, .metric strong { display: block; }
+    .fact span, .muted { color: var(--muted); }
+    .callout {
+      margin: 18px 0;
+      padding: 16px 20px;
+      border-left: 4px solid var(--ember);
+      background: var(--soft);
+      font-size: 1.08rem;
+    }
+    .table-wrap { width: 100%; overflow-x: auto; margin: 16px 0; }
+    table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+    th, td { padding: 10px 12px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: var(--coal); color: var(--bone); font-weight: 600; }
+    tbody tr:nth-child(even) { background: var(--soft); }
+    .swot-card { border-top: 5px solid var(--ember); }
+    .swot-card h3 { margin-top: 0; }
+    .swot-card ul, .plain-list { padding-left: 20px; }
+    .swot-card li, .plain-list li { margin: 6px 0; }
+    .swot-card--weakness { border-top-color: #9c6a12; }
+    .swot-card--opportunity { border-top-color: #28715b; }
+    .swot-card--threat { border-top-color: #9b3840; }
+    .game-card { border-top: 3px solid var(--ember); }
+    .game-card h3 { margin-top: 0; }
+    .game-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
+    .social-table td:first-child { white-space: nowrap; font-weight: 700; }
+    .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .post { margin: 0; padding: 12px; border: 1px solid var(--line); border-radius: 9px; break-inside: avoid; }
+    .post img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 5px; }
+    .post figcaption { padding-top: 8px; font-size: .88rem; }
+    .swatches { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+    .swatch { display: flex; align-items: center; gap: 8px; padding: 7px 10px 7px 7px; border: 1px solid var(--line); border-radius: 999px; font-size: .85rem; }
+    .swatch i { width: 22px; height: 22px; border: 1px solid rgba(0,0,0,.15); border-radius: 50%; }
+    .footer {
+      padding: 22px 52px;
+      background: var(--ink);
+      color: #c9c5bc;
+      font-size: .85rem;
+    }
+    .footer a { color: var(--bone); }
+    .small { font-size: .88rem; color: var(--muted); }
+    .page-break { break-before: page; }
+
+    @media (max-width: 640px) {
+      .document { width: 100%; margin: 0; }
+      .cover { min-height: 520px; padding: 26px; }
+      .content { padding: 28px 22px 40px; }
+      .footer { padding: 20px 22px; }
+      .identity-grid, .game-grid, .persona-grid, .swot-grid, .pillars, .metrics, .gallery { grid-template-columns: 1fr; }
+      .contents ol { columns: 1; }
+    }
+    @page { size: A4; margin: 15mm; }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #fff; font-size: 10pt; line-height: 1.5; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .toolbar { display: none !important; }
+      .document { width: auto; max-width: none; margin: 0; overflow: visible; box-shadow: none; }
+      .cover { min-height: 255mm; padding: 14mm; break-after: page; }
+      .cover__image { max-height: 105mm; }
+      .content { padding: 0; }
+      section { margin: 12mm 0; }
+      h2 { font-size: 18pt; }
+      h3 { font-size: 12pt; }
+      a { color: inherit; text-decoration: none; }
+      .contents a::after, .cover__links a::after { content: none; }
+      .identity-grid, .game-grid, .persona-grid, .swot-grid, .pillars, .metrics { gap: 8px; }
+      .fact, .card, .swot-card, .pillar, .metric { padding: 11px; }
+      .gallery { gap: 8px; }
+      .post { padding: 7px; }
+      .post img { max-height: 82mm; }
+      .footer { margin: 12mm -15mm -15mm; padding: 8mm 15mm; }
+      .page-break { break-before: page; }
+      tr, figure, .callout { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="toolbar" aria-label="Actions du document">
+    <button type="button" onclick="window.print()">Imprimer / Enregistrer en PDF</button>
+    <a href="README.md">Ouvrir la version Markdown</a>
+  </nav>
+
+  <main class="document">
+    <header class="cover">
+      <div>
+        <p class="cover__eyebrow">Dossier de communication · 2026</p>
+        <img class="cover__image" src="assets/images/og-image.jpg" alt="Visuel Flexarion : We Create Worlds, studio de jeux vidéo indépendant à Aix-en-Provence">
+      </div>
+      <div>
+        <h1>Flexarion</h1>
+        <p class="cover__tagline">More than games. Experiences.</p>
+        <p class="cover__summary">Projet de communication d’un studio indépendant de création de jeux vidéo basé à Aix-en-Provence. Identité, stratégie éditoriale, réseaux sociaux et présentation des jeux.</p>
+        <div class="cover__links">
+          <a href="https://flexarion.timeoms.fr">Site officiel</a>
+          <a href="https://flexarion.timeoms.fr/press.html">Press Kit</a>
+          <a href="https://flexarion.timeoms.fr/contact.html">Contact</a>
+        </div>
+      </div>
+    </header>
+
+    <div class="content">
+      <nav class="contents" aria-label="Sommaire">
+        <h2>Sommaire</h2>
+        <ol>
+          <li><a href="#projet">Le projet</a></li>
+          <li><a href="#identite">Identité du studio</a></li>
+          <li><a href="#objectifs">Objectifs de communication</a></li>
+          <li><a href="#publics">Publics visés</a></li>
+          <li><a href="#positionnement">Positionnement et messages clés</a></li>
+          <li><a href="#swot">Analyse SWOT</a></li>
+          <li><a href="#personas">Personas de communication</a></li>
+          <li><a href="#univers">Univers graphique et ton éditorial</a></li>
+          <li><a href="#jeux">Les jeux présentés</a></li>
+          <li><a href="#reseaux">Stratégie des réseaux sociaux</a></li>
+          <li><a href="#instagram">Publications Instagram</a></li>
+          <li><a href="#seo">Stratégie SEO</a></li>
+          <li><a href="#indicateurs">Indicateurs et pistes d’action</a></li>
+          <li><a href="#liens">Liens utiles</a></li>
+        </ol>
+      </nav>
+
+      <section id="projet">
+        <h2>Le projet</h2>
+        <p class="lead"><strong>Flexarion</strong> est un studio indépendant français qui imagine et développe des expériences vidéoludiques originales. Le studio réunit Timéo Morsilli, Hugo Banti et Enrique Ruiz autour d’une même ambition : faire dialoguer gameplay, direction artistique, son et ingénierie au service d’univers singuliers.</p>
+        <p>Le projet de communication vise à installer une identité reconnaissable, à présenter les créations du studio et à faire connaître leur développement auprès des joueurs, des communautés de création et des professionnels du jeu vidéo.</p>
+        <div class="identity-grid">
+          <div class="fact"><strong>Activité</strong><span>Création et développement de jeux vidéo indépendants</span></div>
+          <div class="fact"><strong>Localisation</strong><span>Aix-en-Provence, Provence-Alpes-Côte d’Azur, France</span></div>
+          <div class="fact"><strong>Équipe</strong><span>Timéo Morsilli, Hugo Banti et Enrique Ruiz</span></div>
+          <div class="fact"><strong>Signature</strong><span>More than games. Experiences.</span></div>
+        </div>
+      </section>
+
+      <section id="identite">
+        <h2>Identité du studio</h2>
+        <p>Flexarion revendique une approche indépendante et à taille humaine. L’équipe privilégie les concepts lisibles, les univers atmosphériques et le prototypage : les idées sont testées en jeu avant d’être développées à plus grande échelle.</p>
+        <ul class="plain-list">
+          <li><strong>Création :</strong> des mondes et des mécaniques qui portent une intention.</li>
+          <li><strong>Cohérence :</strong> gameplay, image, son et technique avancent ensemble.</li>
+          <li><strong>Transparence :</strong> partager les étapes de conception, les essais et les choix créatifs.</li>
+          <li><strong>Ancrage local :</strong> faire connaître un studio de jeu vidéo indépendant basé à Aix-en-Provence.</li>
+        </ul>
+      </section>
+
+      <section id="objectifs">
+        <h2>Objectifs de communication</h2>
+        <ol class="plain-list">
+          <li>Faire connaître Flexarion et construire une identité de studio mémorable.</li>
+          <li>Présenter les jeux avec des informations compréhensibles et cohérentes d’un canal à l’autre.</li>
+          <li>Créer un lien avec les joueurs grâce aux coulisses, aux journaux de développement et aux échanges communautaires.</li>
+          <li>Développer la crédibilité professionnelle auprès de la presse, des éditeurs et des partenaires potentiels.</li>
+          <li>Renforcer la visibilité en ligne sur les recherches liées au jeu indépendant, aux jeux narratifs et à Aix-en-Provence.</li>
+        </ol>
+      </section>
+
+      <section id="publics">
+        <h2>Publics visés</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Public</th><th>Besoins</th><th>Contenus à privilégier</th></tr></thead>
+            <tbody>
+              <tr><td>Joueurs et joueuses de jeux indépendants</td><td>Univers originaux, mécaniques intéressantes, informations de sortie</td><td>Fiches de jeux, visuels, actualités et playtests</td></tr>
+              <tr><td>Communautés de game development</td><td>Retours de production et choix techniques expliqués</td><td>Devlogs, prototypes, processus artistique et technique</td></tr>
+              <tr><td>Presse et créateurs de contenu</td><td>Informations fiables, visuels réutilisables, contact clair</td><td>Press Kit, descriptions officielles et actualités</td></tr>
+              <tr><td>Éditeurs et partenaires</td><td>Vision de production cohérente et équipe identifiable</td><td>Présentation du studio et état d’avancement</td></tr>
+              <tr><td>Public local et étudiants</td><td>Découverte d’un studio créatif de la région</td><td>Présentation de l’équipe, actualités et relais locaux</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="positionnement">
+        <h2>Positionnement et messages clés</h2>
+        <blockquote class="callout"><strong>Flexarion est un studio indépendant d’Aix-en-Provence qui conçoit des jeux vidéo à taille humaine, où la direction artistique et la technique renforcent l’expérience de jeu.</strong></blockquote>
+        <ul class="plain-list">
+          <li>Flexarion est un studio indépendant français basé à Aix-en-Provence.</li>
+          <li>Ses projets explorent des univers et des expériences de jeu distincts.</li>
+          <li>Le studio partage les coulisses de création dans son devlog et son espace presse.</li>
+          <li><em>Les Veilleurs de Brume</em> est le projet mis en avant dans la communication actuelle.</li>
+        </ul>
+        <p>La proposition de valeur ne se limite pas au résultat final : Flexarion donne aussi à voir la fabrication des jeux, les idées testées et les intentions derrière les choix artistiques et techniques.</p>
+      </section>
+
+      <section id="swot" class="page-break">
+        <h2>Analyse SWOT</h2>
+        <p>Cette analyse distingue les facteurs <strong>internes</strong> au studio (forces et faiblesses) des facteurs <strong>externes</strong> (opportunités et menaces). Elle sert de base à la stratégie de communication et ne constitue pas un bilan de performance.</p>
+        <div class="swot-grid">
+          <article class="swot-card">
+            <h3>Forces <span class="muted">· internes</span></h3>
+            <ul>
+              <li>Équipe fondatrice aux compétences complémentaires en développement et en modélisation 3D.</li>
+              <li>Identité visuelle distinctive : univers sombre, accent orange et signature mémorisable.</li>
+              <li>Univers de jeux différenciés et production phare identifiable : <em>Les Veilleurs de Brume</em>.</li>
+              <li>Site réunissant fiches de jeux, devlogs, Press Kit et contact.</li>
+            </ul>
+          </article>
+          <article class="swot-card swot-card--weakness">
+            <h3>Faiblesses <span class="muted">· internes</span></h3>
+            <ul>
+              <li>Jeune structure encore en phase de construction de sa notoriété et de sa communauté.</li>
+              <li>Moyens humains et temps limités pour produire régulièrement des contenus et développer plusieurs projets.</li>
+              <li>La présentation simultanée de trois jeux peut disperser l’attention si les priorités ne sont pas hiérarchisées.</li>
+              <li>Les calendriers et informations de production doivent être maintenus à jour sur tous les canaux.</li>
+            </ul>
+          </article>
+          <article class="swot-card swot-card--opportunity">
+            <h3>Opportunités <span class="muted">· externes</span></h3>
+            <ul>
+              <li>Les communautés de jeux indépendants permettent de partager les coulisses et de recueillir des retours.</li>
+              <li>L’ancrage à Aix-en-Provence ouvre des possibilités de relais locaux, étudiants et régionaux.</li>
+              <li>Les devlogs artistiques et techniques apportent une matière éditoriale régulière.</li>
+              <li>Le Press Kit, les pages bilingues et itch.io facilitent la découverte par la presse et les publics internationaux.</li>
+            </ul>
+          </article>
+          <article class="swot-card swot-card--threat">
+            <h3>Menaces <span class="muted">· externes</span></h3>
+            <ul>
+              <li>Le secteur indépendant est concurrentiel et les projets se disputent l’attention du public.</li>
+              <li>La portée des publications dépend en partie des algorithmes et des règles des plateformes.</li>
+              <li>Les retards ou changements de production peuvent rendre obsolètes des annonces ou des dates.</li>
+              <li>Une communication trop ambitieuse ou irrégulière peut créer des attentes difficiles à tenir pour une petite équipe.</li>
+            </ul>
+          </article>
+        </div>
+        <h3>Axes d’action issus du SWOT</h3>
+        <ul class="plain-list">
+          <li><strong>Capitaliser sur les forces :</strong> placer <em>Les Veilleurs de Brume</em> au centre du récit de marque et utiliser les devlogs pour montrer concrètement le savoir-faire de l’équipe.</li>
+          <li><strong>Réduire les faiblesses :</strong> prioriser les contenus réutilisables, garder un calendrier réaliste et définir une source de référence pour les informations de production.</li>
+          <li><strong>Saisir les opportunités :</strong> développer les échanges avec les communautés, les relais locaux et la presse à l’aide de contenus adaptés à chaque public.</li>
+          <li><strong>Limiter les menaces :</strong> ne pas dépendre d’une seule plateforme, annoncer les fenêtres de sortie avec prudence et corriger rapidement les informations caduques.</li>
+        </ul>
+      </section>
+
+      <section id="personas">
+        <h2>Personas de communication</h2>
+        <p class="small">Profils de travail destinés à guider les contenus ; ils représentent des besoins possibles, pas des membres réels de la communauté.</p>
+        <div class="persona-grid">
+          <article class="card"><h3>Camille — joueuse d’aventures narratives</h3><p>Découvre les jeux indépendants par leurs univers, leur direction artistique et les recommandations de communautés. Elle veut comprendre le concept, l’ambiance et les plateformes visées.</p><p><strong>Contenus :</strong> présentation du jeu, images d’ambiance et nouvelles de production.</p></article>
+          <article class="card"><h3>Alex — passionné de création vidéoludique</h3><p>S’intéresse aux moteurs, aux outils et aux méthodes de production. Il apprécie les explications concrètes, les prototypes et les retours honnêtes.</p><p><strong>Contenus :</strong> devlogs, coulisses techniques et démonstrations.</p></article>
+          <article class="card"><h3>Morgan — presse ou partenaire professionnel</h3><p>Cherche une présentation fiable du studio, des informations faciles à citer et des ressources immédiatement accessibles.</p><p><strong>Contenus :</strong> Press Kit, biographies, descriptions officielles et contact direct.</p></article>
+        </div>
+      </section>
+
+      <section id="univers">
+        <h2>Univers graphique et ton éditorial</h2>
+        <p>L’identité visuelle associe une base sombre à un orange vif. Elle évoque un univers numérique et cinématographique tout en conservant une bonne lisibilité.</p>
+        <div class="swatches" aria-label="Palette Flexarion">
+          <span class="swatch"><i style="background:#090909"></i>Ink · #090909</span>
+          <span class="swatch"><i style="background:#151515"></i>Coal · #151515</span>
+          <span class="swatch"><i style="background:#F4F2ED"></i>Bone · #F4F2ED</span>
+          <span class="swatch"><i style="background:#FF5A1F"></i>Ember · #FF5A1F</span>
+          <span class="swatch"><i style="background:#7C4DFF"></i>Pulse · #7C4DFF</span>
+        </div>
+        <p><strong>Typographies :</strong> Space Grotesk pour les titres, Inter pour les textes courants et JetBrains Mono pour les informations techniques et les repères.</p>
+        <p><strong>Logo :</strong> <a href="assets/images/logo.svg">télécharger le logotype SVG</a> · <a href="assets/flexarion-presskit.zip">ressources du Press Kit</a>.</p>
+        <ul class="plain-list">
+          <li><strong>Créatif, mais concret :</strong> relier les idées à une expérience de jeu.</li>
+          <li><strong>Passionné et accessible :</strong> expliquer les termes techniques si nécessaire.</li>
+          <li><strong>Transparent :</strong> distinguer les faits, les objectifs et les hypothèses.</li>
+          <li><strong>Cohérent :</strong> reprendre les mêmes noms et informations sur tous les supports.</li>
+        </ul>
+      </section>
+
+      <section id="jeux" class="page-break">
+        <h2>Les jeux présentés</h2>
+        <p>Les fiches décrivent les univers et orientations de travail présentés par le studio. Les plateformes, calendriers et caractéristiques peuvent évoluer ; les informations récentes sont à vérifier sur le site officiel.</p>
+        <div class="game-grid">
+          <article class="card game-card">
+            <img src="assets/images/games/projet-01.webp" alt="Illustration de Les Veilleurs de Brume">
+            <h3>FLX-01 — Les Veilleurs de Brume</h3>
+            <p>Une aventure narrative et d’exploration dans une cité suspendue au-dessus d’un océan de brume. Nara, cartographe nocturne, suit les signaux d’anciens phares et découvre les souvenirs qu’ils éclairent.</p>
+            <p><strong>Communication :</strong> récit, atmosphère, exploration et brouillard volumétrique.</p>
+            <p><strong>Technologie :</strong> Godot 4.3 · <strong>Plateforme :</strong> PC (Windows et Linux).</p>
+            <p><strong>Fenêtre visée :</strong> T4 2027.</p>
+            <p><a href="https://flexarion.timeoms.fr/games/les-veilleurs-de-brume.html">Fiche du jeu</a> · <a href="https://flexarion.timeoms.fr/devlog.html#log-01">Devlog</a></p>
+          </article>
+          <article class="card game-card">
+            <img src="assets/images/games/projet-02.webp" alt="Illustration de Neon Calanques">
+            <h3>FLX-02 — Neon Calanques</h3>
+            <p>Un action roguelite qui transpose l’énergie et les contrastes lumineux du paysage méditerranéen dans une Marseille futuriste.</p>
+            <p><strong>Communication :</strong> mouvement, néons, cel-shading et références méditerranéennes.</p>
+            <p><strong>Technologie présentée :</strong> Unreal Engine 5.</p>
+            <p><a href="https://flexarion.timeoms.fr/games/neon-calanques.html">Fiche du jeu</a> · <a href="https://flexarion.timeoms.fr/devlog.html#log-02">Devlog</a></p>
+          </article>
+          <article class="card game-card">
+            <img src="assets/images/games/projet-03.webp" alt="Illustration de Lisière">
+            <h3>FLX-03 — Lisière</h3>
+            <p>Un puzzle contemplatif où la lumière, le son et la mémoire guident la progression à travers une forêt.</p>
+            <p><strong>Communication :</strong> ambiance sonore, exploration calme et énigmes.</p>
+            <p><strong>Technologie :</strong> Godot 4 · <strong>Plateformes envisagées :</strong> PC et mobile.</p>
+            <p><a href="https://flexarion.timeoms.fr/games/lisiere.html">Fiche du jeu</a> · <a href="https://flexarion.timeoms.fr/devlog.html#log-03">Devlog</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section id="reseaux">
+        <h2>Stratégie des réseaux sociaux</h2>
+        <p>Le site officiel est la source de référence pour les informations complètes. Les réseaux servent à attirer l’attention, partager les étapes de création et diriger vers les fiches, le devlog ou le Press Kit.</p>
+        <div class="table-wrap">
+          <table class="social-table">
+            <thead><tr><th>Canal</th><th>Rôle</th><th>Présence / lien</th></tr></thead>
+            <tbody>
+              <tr><td>Site officiel</td><td>Présentation centrale du studio, des jeux et des actualités</td><td><a href="https://flexarion.timeoms.fr">flexarion.timeoms.fr</a></td></tr>
+              <tr><td>Reddit</td><td>Échanges communautaires et relais autour du studio</td><td><a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC">r/aixflexarion</a></td></tr>
+              <tr><td>Instagram</td><td>Formats visuels : univers, équipe, projets et identité</td><td>Visuels préparés ci-dessous</td></tr>
+              <tr><td>Bluesky</td><td>Actualités et échanges avec les communautés créatives</td><td><a href="https://bsky.app/profile/flexarion-studio.bsky.social">Profil Flexarion</a></td></tr>
+              <tr><td>YouTube</td><td>Vidéos, présentations et contenus de développement</td><td><a href="https://www.youtube.com/@FlexarionStudio">FlexarionStudio</a></td></tr>
+              <tr><td>itch.io</td><td>Vitrine de projets et éventuels prototypes jouables</td><td><a href="https://flexarion.itch.io">flexarion.itch.io</a></td></tr>
+              <tr><td>GitHub</td><td>Présentation des activités et dépôts publics</td><td><a href="https://github.com/flexarion-studio">flexarion-studio</a></td></tr>
+              <tr><td>Fandom</td><td>Espace communautaire documentaire</td><td><a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki">Wiki Flexarion Games</a></td></tr>
+              <tr><td>Relais étudiant</td><td>Visibilité auprès de la communauté locale</td><td><a href="https://bdeinfoaix.alwaysdata.net/liens">BDE Info Aix</a></td></tr>
+              <tr><td>X / presse</td><td>À développer si un compte ou un relais officiel est confirmé</td><td>À compléter</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Piliers éditoriaux</h3>
+        <div class="pillars">
+          <article class="pillar"><strong>Univers</strong><br>Ambiances, lieux et personnages.</article>
+          <article class="pillar"><strong>Coulisses</strong><br>Essais artistiques, techniques ou sonores.</article>
+          <article class="pillar"><strong>Équipe</strong><br>Personnes, rôles et savoir-faire.</article>
+          <article class="pillar"><strong>Actualités</strong><br>Étapes franchies et prochaines actions.</article>
+          <article class="pillar"><strong>Communauté</strong><br>Questions, retours et playtests lorsqu’ils sont ouverts.</article>
+        </div>
+        <p>Chaque publication devrait comporter un appel à l’action simple : découvrir une fiche, lire un devlog, rejoindre une discussion ou consulter le Press Kit.</p>
+      </section>
+
+      <section id="instagram" class="page-break">
+        <h2>Exemples de publications Instagram</h2>
+        <p>Huit visuels sont préparés. Les légendes proposées sont regroupées dans <a href="posts/legendes.md">posts/legendes.md</a>.</p>
+        <div class="gallery">
+          <figure class="post"><img src="posts/flexarion-post-01.png" alt="Publication présentant Les Veilleurs de Brume"><figcaption><strong>01 · Les Veilleurs de Brume</strong><br>Introduire le jeu phare par son héroïne, son univers brumeux et la cartographie.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-02.png" alt="Publication présentant le studio Flexarion"><figcaption><strong>02 · Le studio</strong><br>Présenter l’indépendance du studio et son ancrage à Aix-en-Provence.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-03.png" alt="Publication autour de la signature More than games. Experiences."><figcaption><strong>03 · Manifeste</strong><br>Exprimer la vision créative et le dialogue entre art, son, code et interaction.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-04.png" alt="Publication résumant les caractéristiques de FLX-01"><figcaption><strong>04 · Fiche FLX-01</strong><br>Résumer genre, moteur, plateformes et fenêtre de sortie visée.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-05.png" alt="Publication présentant Neon Calanques"><figcaption><strong>05 · Neon Calanques</strong><br>Présenter l’identité visuelle et l’orientation action roguelite.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-06.png" alt="Publication présentant Lisière"><figcaption><strong>06 · Lisière</strong><br>Faire découvrir l’approche contemplative et sonore du jeu.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-07.png" alt="Publication présentant les membres de l’équipe Flexarion"><figcaption><strong>07 · L’équipe</strong><br>Présenter Timéo, Hugo et Enrique ainsi que leurs compétences.</figcaption></figure>
+          <figure class="post"><img src="posts/flexarion-post-08.png" alt="Publication invitant à contacter Flexarion"><figcaption><strong>08 · Contact</strong><br>Orienter presse, éditeurs, partenaires et joueurs vers les bons points de contact.</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="seo">
+        <h2>Stratégie SEO</h2>
+        <p>Relier le nom du studio à son activité, sa localisation et aux univers de ses jeux. Intégrer les expressions naturellement dans les titres, descriptions, textes et publications, sans accumulation artificielle.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Intention</th><th>Expressions à travailler</th></tr></thead>
+            <tbody>
+              <tr><td>Studio et activité</td><td>Flexarion, studio indépendant, studio de jeux vidéo, développement de jeux vidéo</td></tr>
+              <tr><td>Localisation</td><td>studio de jeux vidéo Aix-en-Provence, jeu vidéo indépendant français, Provence-Alpes-Côte d’Azur</td></tr>
+              <tr><td>Genres</td><td>aventure narrative, jeu narratif, exploration, action roguelite, puzzle contemplatif</td></tr>
+              <tr><td>Création</td><td>game design, développement indépendant, direction artistique de jeu vidéo, devlog jeu vidéo</td></tr>
+              <tr><td>Univers des jeux</td><td>Les Veilleurs de Brume, aventure atmosphérique, Neon Calanques, roguelite méditerranéen, Lisière, puzzle sonore</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>À propos de « GTA 6 » :</strong> ne pas l’utiliser comme mot-clé principal pour attirer du trafic sans rapport direct. Une comparaison n’a sa place que dans un contenu éditorial réellement pertinent, clairement formulé et utile au lectorat.</p>
+        <ul class="plain-list">
+          <li>Créer un titre et une description distincts pour chaque page importante.</li>
+          <li>Utiliser des URLs lisibles et des liens internes entre le site, les fiches et le devlog.</li>
+          <li>Ajouter des textes alternatifs descriptifs aux visuels.</li>
+          <li>Vérifier dates, plateformes et statuts avant les annonces.</li>
+        </ul>
+      </section>
+
+      <section id="indicateurs">
+        <h2>Indicateurs et pistes d’action</h2>
+        <p>Aucun résultat chiffré n’est avancé dans ce dossier. Ces indicateurs sont proposés pour suivre la progression de la communication.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Objectif</th><th>Indicateurs possibles</th></tr></thead>
+            <tbody>
+              <tr><td>Visibilité</td><td>Impressions, portée, visites du site et recherches du nom Flexarion</td></tr>
+              <tr><td>Intérêt pour les jeux</td><td>Consultations des fiches, clics vers itch.io et visionnages vidéo</td></tr>
+              <tr><td>Engagement</td><td>Commentaires, réponses, partages, inscriptions aux playtests et retours reçus</td></tr>
+              <tr><td>Visibilité professionnelle</td><td>Téléchargements du Press Kit et prises de contact</td></tr>
+              <tr><td>Référencement</td><td>Requêtes génératrices de visites, pages d’entrée et liens externes pertinents</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Pour comparer les canaux, utiliser des liens de campagne distincts (UTM) et un suivi mensuel. Interpréter les données dans leur contexte : une petite communauté active peut être plus utile qu’une portée élevée sans interaction.</p>
+        <h3>Pistes de développement</h3>
+        <ul class="plain-list">
+          <li>Confirmer et harmoniser les URL des profils sociaux avant diffusion.</li>
+          <li>Associer les visuels à des dates et à des appels à l’action dans un calendrier éditorial réaliste.</li>
+          <li>Ajouter des articles ou des démonstrations vidéo aux contenus du devlog.</li>
+          <li>Préparer des descriptions courtes des jeux pour les bios, plateformes et dossiers médias.</li>
+          <li>Mettre à jour le dossier dès qu’une information de production ou un canal officiel change.</li>
+        </ul>
+      </section>
+
+      <section id="liens">
+        <h2>Liens utiles</h2>
+        <ul class="plain-list">
+          <li><a href="https://flexarion.timeoms.fr">Site officiel</a></li>
+          <li><a href="https://flexarion.timeoms.fr/studio.html">Présentation du studio</a></li>
+          <li><a href="https://flexarion.timeoms.fr/games.html">Catalogue des jeux</a></li>
+          <li><a href="https://flexarion.timeoms.fr/devlog.html">Journal de développement</a></li>
+          <li><a href="https://flexarion.timeoms.fr/press.html">Press Kit et ressources graphiques</a></li>
+          <li><a href="https://flexarion.timeoms.fr/contact.html">Contact</a></li>
+          <li><a href="posts/legendes.md">Légendes des publications</a></li>
+          <li><a href="assets/flexarion-presskit.zip">Archive des ressources du Press Kit</a></li>
+        </ul>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p><strong>Flexarion</strong> · Studio indépendant de jeux vidéo · Aix-en-Provence, France</p>
+      <p><a href="https://flexarion.timeoms.fr">flexarion.timeoms.fr</a> · Dossier de communication · 2026</p>
+    </footer>
+  </main>
+</body>
+</html>
