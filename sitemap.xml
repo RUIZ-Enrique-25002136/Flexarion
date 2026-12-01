@@ -9,17 +9,17 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://flexarion.timeoms.fr/games/protocole-eclipse.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://flexarion.timeoms.fr/games.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://flexarion.timeoms.fr/studio.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://flexarion.timeoms.fr/games/les-veilleurs-de-brume.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -34,12 +34,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://flexarion.timeoms.fr/games/lisiere.html</loc>
+    <loc>https://flexarion.timeoms.fr/games/registre-404.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://flexarion.timeoms.fr/games/neon-calanques.html</loc>
+    <loc>https://flexarion.timeoms.fr/games/signal-mort.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -69,6 +69,11 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://flexarion.timeoms.fr/en/games/protocole-eclipse.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://flexarion.timeoms.fr/en/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
@@ -76,11 +81,6 @@
   <url>
     <loc>https://flexarion.timeoms.fr/en/games.html</loc>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html</loc>
-    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -99,12 +99,12 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://flexarion.timeoms.fr/en/games/lisiere.html</loc>
+    <loc>https://flexarion.timeoms.fr/en/games/registre-404.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://flexarion.timeoms.fr/en/games/neon-calanques.html</loc>
+    <loc>https://flexarion.timeoms.fr/en/games/signal-mort.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

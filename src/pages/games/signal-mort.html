@@ -1,0 +1,178 @@
+<!-- @meta
+{
+  "out": "games/signal-mort.html",
+  "lang": "fr",
+  "nav": "games",
+  "prefix": "../",
+  "animations": true,
+  "gameCode": "FLX-02",
+  "scripts": ["js/wishlist.js", "js/lightbox.js", "js/newsletter.js"],
+  "canonical": "games/signal-mort.html",
+  "frPath": "games/signal-mort.html",
+  "enPath": "en/games/signal-mort.html",
+  "title": "Signal Mort | Petit jeu dystopique arcade — Flexarion",
+  "description": "Signal Mort est un petit jeu d'infiltration arcade et de piratage rapide dans l'univers dystopique de Protocole Éclipse, développé sur Godot 4 par Flexarion.",
+  "ogImageAlt": "Signal Mort — Petit jeu dystopique indépendant par Flexarion.",
+  "sitemap": { "changefreq": "monthly", "priority": "0.8" },
+  "jsonLd": "  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"VideoGame\",\n        \"name\": \"Signal Mort\",\n        \"alternateName\": \"Dead Signal\",\n        \"url\": \"https://flexarion.timeoms.fr/games/signal-mort.html\",\n        \"description\": \"Petit jeu dystopique d'infiltration arcade et de piratage rapide dans les couloirs de données sous le Secteur-09.\",\n        \"genre\": \"Infiltration arcade & piratage rapide\",\n        \"gamePlatform\": [\"PC\", \"Web\"],\n        \"applicationCategory\": \"Game\",\n        \"datePublished\": \"2027-06-20\",\n        \"releaseDate\": \"2027-06-20\",\n        \"author\": { \"@type\": \"Organization\", \"name\": \"Flexarion\", \"url\": \"https://flexarion.timeoms.fr/\" },\n        \"inLanguage\": \"fr-FR\"\n      },\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Accueil\", \"item\": \"https://flexarion.timeoms.fr/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Les jeux\", \"item\": \"https://flexarion.timeoms.fr/games.html\" },\n          { \"@type\": \"ListItem\", \"position\": 3, \"name\": \"Signal Mort\", \"item\": \"https://flexarion.timeoms.fr/games/signal-mort.html\" }\n        ]\n      }\n    ]\n  }"
+}
+-->
+<body id="top">
+  {{> header}}
+
+  {{> mobile-menu}}
+
+  <main id="main-content">
+    <section class="page-hero" data-hero aria-labelledby="game-title">
+      <div class="container-flx">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <ol>
+            <li><a href="../index.html">Accueil</a></li>
+            <li><a href="../games.html">Les jeux</a></li>
+            <li><span aria-current="page">Signal Mort</span></li>
+          </ol>
+        </nav>
+
+        <h1 id="game-title" class="page-hero__title">
+          <span class="page-hero__kicker">FLX-02 · Petit jeu compagnon · Godot 4</span>
+          <span class="page-hero__display">
+            <span class="split-word"><span>SIGNAL</span></span>
+            <span class="split-word"><span class="text-ember">MORT</span></span>
+          </span>
+        </h1>
+
+        <div class="dossier-strip mt-8" data-hero-fade>
+          <span>Dossier : <strong>FLX-02</strong></span>
+          <span>Format : <strong>Petit jeu · Sessions de 5 à 10 min</strong></span>
+          <span>Univers : <strong>Sous-réseau du Secteur-09</strong></span>
+          <span>Fenêtre : <strong>2027 · PC / Web</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" aria-labelledby="pitch-heading">
+      <div class="container-flx">
+        <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
+          <div class="lg:col-span-5">
+            <figure class="media-frame aspect-[4/5]" data-mask-reveal>
+              <img src="../assets/images/games/projet-02.webp" width="800" height="1000" alt="Illustration géométrique violette de Signal Mort, petit jeu dystopique de Flexarion" loading="eager">
+              <figcaption class="media-frame__caption tag">FLX-02 · Petit jeu</figcaption>
+            </figure>
+          </div>
+
+          <div class="lg:col-span-7 prose-flx" data-reveal>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="status status--soon">Petit projet · Fenêtre 2027</span>
+              <span class="badge-scale">Petit jeu · Format court</span>
+            </div>
+            <h2 id="pitch-heading" class="h-sub mt-6">Franchir le pare-feu avant la purge</h2>
+            <p class="mt-4">
+              Né d’une game jam interne pendant la préproduction de <a href="protocole-eclipse.html"><strong>Protocole Éclipse</strong></a>, <em>Signal Mort</em> est une capsule nerveuse et rejouable qui plonge au cœur de la fibre optique souterraine du Secteur-09.
+            </p>
+            <p>
+              Vous pilotez un paquet de données rebelle lancé à travers des couloirs géométriques qui se referment derrière vous. Esquivez les sondes d’audit, déclenchez des impulsions de brouillage au millimètre et extrayez des fragments d’archives censurées avant la déconnexion forcée. Un format court et pur, pensé pour être joué en quelques minutes sur PC ou navigateur.
+            </p>
+
+            <div class="mt-8 flex flex-wrap gap-4">
+              <button type="button" class="btn btn--primary" data-wishlist-btn="Signal Mort" data-magnetic>
+                <span>Suivre la sortie sur Itch.io / Steam</span>
+                <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <a href="../devlog.html#log-02" class="btn" data-magnetic>
+                <span>Lire le devlog direction artistique</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section section--coal" aria-labelledby="pillars-heading">
+      <div class="container-flx">
+        <div class="section-head">
+          <span class="eyebrow">01 / Piliers de gameplay</span>
+          <h2 id="pillars-heading" class="h-section mt-4" data-split>
+            Compact, tendu, rejouable
+          </h2>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-3" data-reveal-stagger>
+          <article class="value-card" data-reveal>
+            <span class="mono text-ember">Pilier 01 · Runs de 5 minutes</span>
+            <h3 class="h-sub mt-3">Action immédiate</h3>
+            <p>Aucun temps mort : une touche pour dasher, une touche pour brouiller le signal. Chaque tentative ne dure que quelques minutes mais pousse à affiner sa trajectoire.</p>
+          </article>
+
+          <article class="value-card" data-reveal>
+            <span class="mono text-ember">Pilier 02 · Lisibilité brutale</span>
+            <h3 class="h-sub mt-3">Contraste extrême</h3>
+            <p>Architecture minimaliste en noir absolu, violet pulse et orange alerte : vous lisez instantanément les zones sûres, les pare-feu mobiles et les cônes des sondes.</p>
+          </article>
+
+          <article class="value-card" data-reveal>
+            <span class="mono text-ember">Pilier 03 · Lien narratif</span>
+            <h3 class="h-sub mt-3">Fragments du Secteur-09</h3>
+            <p>Chaque paquet sauvé débloque un court mémo interne de l’Autorité Centrale qui éclaire l’univers de <em>Protocole Éclipse</em> sous un angle inédit.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="specs-heading">
+      <div class="container-flx">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">02 / Fiche technique</span>
+            <h2 id="specs-heading" class="h-section mt-4" data-split>
+              Spécifications &amp; Format
+            </h2>
+          </div>
+          <p class="lead" data-reveal>
+            Un petit jeu léger sous Godot 4 pensé pour tourner sur n’importe quel ordinateur ou directement sur Itch.io.
+          </p>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-2" data-reveal-stagger>
+          <div class="contact-card" data-reveal>
+            <p class="mono text-ember">Informations de production</p>
+            <dl class="specs-list">
+              <div class="specs-list__row"><dt>Format</dt><dd>Petit jeu indépendant (1–2 h + score attack)</dd></div>
+              <div class="specs-list__row"><dt>Moteur</dt><dd>Godot 4</dd></div>
+              <div class="specs-list__row"><dt>Fenêtre visée</dt><dd>2027 (en amont de FLX-01)</dd></div>
+              <div class="specs-list__row"><dt>Plateformes</dt><dd>PC (Windows, Linux), Web (Itch.io)</dd></div>
+              <div class="specs-list__row"><dt>Langues</dt><dd>Français, Anglais</dd></div>
+            </dl>
+          </div>
+
+          <div class="contact-card" data-reveal>
+            <p class="mono text-ember">Configuration PC minimale estimée</p>
+            <dl class="specs-list">
+              <div class="specs-list__row"><dt>OS</dt><dd>Windows 10 · Linux · Navigateur WebGL 2</dd></div>
+              <div class="specs-list__row"><dt>Processeur</dt><dd>Dual-core 2.0 GHz</dd></div>
+              <div class="specs-list__row"><dt>Mémoire</dt><dd>4 Go RAM</dd></div>
+              <div class="specs-list__row"><dt>Carte graphique</dt><dd>GPU intégré compatible Vulkan / OpenGL 3.3</dd></div>
+              <div class="specs-list__row"><dt>Stockage</dt><dd>500 Mo</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    {{> game-gallery}}
+
+    {{> game-devlog}}
+
+    <hr class="rule">
+
+    {{> newsletter}}
+  </main>
+
+  {{> footer}}
+</body>
+</html>

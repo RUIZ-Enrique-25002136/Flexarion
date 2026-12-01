@@ -4,28 +4,28 @@
     <title>Flexarion — Studio Engineering Devlog</title>
     <link>https://flexarion.timeoms.fr/en/devlog.html</link>
     <atom:link href="https://flexarion.timeoms.fr/en/feed.xml" rel="self" type="application/rss+xml" />
-    <description>Engineering notes, cel-shading art direction, and procedural audio architecture from independent studio Flexarion (Aix-en-Provence).</description>
+    <description>Engineering dispatches on our flagship dystopian stealth game Eclipse Protocol and smaller companion games (Dead Signal, Registry 404) by Flexarion (Aix-en-Provence).</description>
     <language>en-US</language>
     <item>
-      <title>Procedural Audio Architecture and Minimalist Synth Pads</title>
+      <title>DSP Synthesis, Radio Jamming, and Audio Deduction in Godot 4</title>
       <link>https://flexarion.timeoms.fr/en/devlog.html#log-03</link>
       <guid>https://flexarion.timeoms.fr/en/devlog.html#log-03</guid>
       <pubDate>Tue, 10 Nov 2026 10:00:00 +0100</pubDate>
-      <description>Lisière: how every puzzle stone drives a live additive synth graph and resonant low-pass filter in Godot 4 and PipeWire.</description>
+      <description>Registry 404 (companion small game): how a real-time bandpass filter and white-noise DSP graph in Godot 4 and PipeWire turns radio surveillance into a dystopian puzzle.</description>
     </item>
     <item>
-      <title>Art Direction: Translating Mediterranean Calanques Light into Cel-Shading</title>
+      <title>Brutalist Art Direction: High-Speed Readability for a Compact Arcade Stealth Game</title>
       <link>https://flexarion.timeoms.fr/en/devlog.html#log-02</link>
       <guid>https://flexarion.timeoms.fr/en/devlog.html#log-02</guid>
       <pubDate>Wed, 14 Oct 2026 10:00:00 +0200</pubDate>
-      <description>Neon Calanques: building a custom cel-shaded pipeline in Unreal Engine 5 pairing blinding limestone with nocturnal neon emission.</description>
+      <description>Dead Signal (short capsule): designing high-contrast geometric data tunnels (obsidian ink, pulse violet, and alert ember) for instant silhouette readability mid-run.</description>
     </item>
     <item>
-      <title>Generating Wind-Reactive Volumetric Fog in Godot 4</title>
+      <title>Volumetric Surveillance Cones and Dynamic Blind Spots in Godot 4.3</title>
       <link>https://flexarion.timeoms.fr/en/devlog.html#log-01</link>
       <guid>https://flexarion.timeoms.fr/en/devlog.html#log-01</guid>
       <pubDate>Fri, 18 Sep 2026 10:00:00 +0200</pubDate>
-      <description>The Mist Watchers: technical deep dive on 3D Worley-Perlin density shaders, 15 Hz wind vector fields, and lighthouse lighting in Godot 4.3.</description>
+      <description>Eclipse Protocol (flagship game): technical breakdown of our optical sweep shaders, real-time monolith occlusion, and the 4-minute blackout cycle running at 60 fps.</description>
     </item>
   </channel>
 </rss>

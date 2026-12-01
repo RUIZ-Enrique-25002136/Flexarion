@@ -18,6 +18,7 @@
   .no-js .main-nav { width: 100%; overflow-x: auto; }
   .no-js .main-nav__list { flex-wrap: nowrap; }
   .no-js .nav-link { white-space: nowrap; padding-inline: 0.6rem; }
+  .page-curtain { display: none !important; animation: none !important; }
 }
 
 @media (max-width: 639.98px) {
@@ -74,6 +75,9 @@
   .team-card__hover { opacity: 1; transform: none; }
   .team-card__portrait img { filter: grayscale(0.4); }
   .cursor { display: none; }
+}
+@media (hover: none) and (pointer: coarse) {
+  .page-curtain { display: none !important; animation: none !important; }
 }
 
 /* ---------- Mouvement réduit (WCAG 2.3.3) ---------- */

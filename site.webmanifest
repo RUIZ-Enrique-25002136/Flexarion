@@ -1,7 +1,7 @@
 {
-  "name": "Flexarion — Studio de jeux vidéo indépendant",
+  "name": "Flexarion — Protocole Éclipse & Jeux dystopiques",
   "short_name": "Flexarion",
-  "description": "Studio indépendant de création et développement de jeux vidéo basé à Aix-en-Provence, France.",
+  "description": "Studio indépendant à Aix-en-Provence centré sur le jeu dystopique Protocole Éclipse et de petits jeux parallèles.",
   "lang": "fr",
   "start_url": "/",
   "display": "standalone",

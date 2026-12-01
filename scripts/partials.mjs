@@ -23,6 +23,8 @@ const SOCIAL_ICONS = {
   youtube: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor" stroke="none"/></svg>`,
   itch: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4.5 6.5 6 4h12l1.5 2.5v2a2 2 0 0 1-3.5 1.3 2 2 0 0 1-4 0 2 2 0 0 1-4 0A2 2 0 0 1 4.5 8.5v-2Z"/><path d="M5.5 10.5V19a1.5 1.5 0 0 0 1.5 1.5h10a1.5 1.5 0 0 0 1.5-1.5v-8.5"/><path d="M9.5 15h5M12 12.5v5"/></svg>`,
   github: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>`,
+  reddit: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>`,
+  fandom: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>`,
 };
 
 const SOCIAL_NETWORKS = Object.entries(SITE_DATA.social).map(([key, item]) => ({
@@ -48,9 +50,9 @@ const LABELS = {
     mainNavAria: 'Navigation principale',
     mobileNavAria: 'Navigation mobile',
     menuOpen: 'Ouvrir le menu',
-    cta: 'Parler d’un projet',
-    studioTagline: 'Studio indépendant · Aix-en-Provence',
-    footerDesc: 'Studio indépendant de développement et création de jeux vidéo basé à Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.',
+    cta: 'Parler du projet',
+    studioTagline: 'Studio indépendant · Jeux d’histoire dystopiques · Aix-en-Provence',
+    footerDesc: 'Studio indépendant à Aix-en-Provence spécialisé dans le jeu d’histoire dystopique : un gros jeu phare (Protocole Éclipse) mis en avant et plusieurs titres en production.',
     newTab: 'nouvel onglet',
     socialAria: 'Réseaux sociaux de Flexarion',
     navTitle: 'Navigation',
@@ -61,14 +63,14 @@ const LABELS = {
     privacy: 'Politique de confidentialité',
     sitemap: 'Plan du site (XML)',
     rss: 'Flux RSS (Devlog)',
-    copyright: 'Flexarion — Studio indépendant de jeux vidéo à Aix-en-Provence. Tous droits réservés.',
+    copyright: 'Flexarion — Studio indépendant de jeux vidéo dystopiques à Aix-en-Provence. Tous droits réservés.',
     top: 'Haut de page',
     langSwitchAria: 'Choix de la langue',
     nav: [
       { id: 'home', path: 'index.html', label: 'Accueil' },
-      { id: 'studio', path: 'studio.html', label: 'Le studio' },
-      { id: 'games', path: 'games.html', label: 'Nos jeux' },
+      { id: 'games', path: 'games.html', label: 'Les jeux' },
       { id: 'devlog', path: 'devlog.html', label: 'Devlog' },
+      { id: 'studio', path: 'studio.html', label: 'Le studio' },
       { id: 'faq', path: 'faq.html', label: 'FAQ' },
       { id: 'contact', path: 'contact.html', label: 'Contact' },
     ],
@@ -84,8 +86,8 @@ const LABELS = {
     mobileNavAria: 'Mobile navigation',
     menuOpen: 'Open menu',
     cta: 'Start a conversation',
-    studioTagline: 'Independent studio · Aix-en-Provence',
-    footerDesc: 'Independent game development studio based in Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.',
+    studioTagline: 'Independent studio · Dystopian story games · Aix-en-Provence',
+    footerDesc: 'Independent game studio in Aix-en-Provence crafting dystopian story games: one flagship title (Eclipse Protocol) in the spotlight with several games in production.',
     newTab: 'new tab',
     socialAria: 'Flexarion social channels',
     navTitle: 'Navigation',
@@ -96,14 +98,14 @@ const LABELS = {
     privacy: 'Privacy policy',
     sitemap: 'XML Sitemap',
     rss: 'RSS Feed (Devlog)',
-    copyright: 'Flexarion — Independent game studio in Aix-en-Provence. All rights reserved.',
+    copyright: 'Flexarion — Independent dystopian game studio in Aix-en-Provence. All rights reserved.',
     top: 'Back to top',
     langSwitchAria: 'Language selector',
     nav: [
       { id: 'home', path: 'index.html', label: 'Home' },
-      { id: 'studio', path: 'studio.html', label: 'Studio' },
       { id: 'games', path: 'games.html', label: 'Games' },
       { id: 'devlog', path: 'devlog.html', label: 'Devlog' },
+      { id: 'studio', path: 'studio.html', label: 'Studio' },
       { id: 'faq', path: 'faq.html', label: 'FAQ' },
       { id: 'contact', path: 'contact.html', label: 'Contact' },
     ],
@@ -349,16 +351,16 @@ export function renderNewsletter(meta) {
         <div class="newsletter-box">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
-              <span class="eyebrow">${isEn ? 'Newsletter &amp; Playtests' : 'Infolettre &amp; Playtests'}</span>
+              <span class="eyebrow">${isEn ? 'Transmission &amp; Private Playtests' : 'Canal crypté &amp; Playtests privés'}</span>
               <h2 id="newsletter-heading" class="h-sub mt-4" style="font-size: clamp(1.6rem, 3vw, 2.4rem);">
                 ${isEn
-                  ? 'Follow development &amp; access private demos'
-                  : 'Suivre le développement &amp; accéder aux démos privées'}
+                  ? 'Intercept Eclipse Protocol updates &amp; test builds'
+                  : 'Suivre Protocole Éclipse &amp; accéder aux démos privées'}
               </h2>
               <p class="mt-3 text-muted max-w-xl">
                 ${isEn
-                  ? 'One concise dispatch per major milestone: devlog notes on The Mist Watchers, playtest invitations, and release dates. Zero spam.'
-                  : 'Un message par jalon majeur : notes de devlog sur Les Veilleurs de Brume, invitations aux playtests privés et dates d’annonce. Zéro spam.'}
+                  ? 'One concise dispatch per milestone: devlog breakdowns on Eclipse Protocol, early access to our small companion games, and playtest invites. Zero spam.'
+                  : 'Une transmission par jalon majeur : coulisses techniques de Protocole Éclipse, accès anticipé à nos petits jeux compagnons et invitations aux playtests. Zéro spam.'}
               </p>
             </div>
             <div class="lg:col-span-6">
@@ -534,9 +536,10 @@ export function renderHeadCommon(meta, assetVersions = {}) {
     : '';
 
   const useAnimations = !!meta.animations;
+  const ptBoot = `var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}`;
   const bootScript = useAnimations
-    ? `(function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();`
-    : `(function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js','anim-fallback');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}})();`;
+    ? `(function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');${ptBoot}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();`
+    : `(function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js','anim-fallback');${ptBoot}})();`;
 
   const gsapScripts = useAnimations
     ? `\n  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>\n  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>`
@@ -545,6 +548,13 @@ export function renderHeadCommon(meta, assetVersions = {}) {
   const animScript = useAnimations
     ? `\n  <script src="${p}${versionedPath('js/animations.js', assetVersions)}" defer></script>`
     : '';
+
+  const defaultKeywords = meta.lang === 'en'
+    ? 'dystopian, story game, dystopian story game, narrative indie game, Eclipse Protocol, Flexarion'
+    : 'dystopique, jeu d\'histoire, jeu d\'histoire dystopique, jeu narratif indépendant, Protocole Éclipse, Flexarion';
+  const keywordsTag = meta.noindex
+    ? ''
+    : `\n  <meta name="keywords" content="${escapeHtmlAttr(meta.keywords || defaultKeywords)}">`;
 
   return `<!DOCTYPE html>
 <html lang="${meta.lang}" class="no-js">
@@ -556,16 +566,18 @@ export function renderHeadCommon(meta, assetVersions = {}) {
   </script>
 
   <title>${meta.title}</title>
-  <meta name="description" content="${meta.description}">
+  <meta name="description" content="${meta.description}">${keywordsTag}
   <meta name="robots" content="${meta.noindex ? 'noindex, nofollow' : 'index, follow'}">
   <meta name="theme-color" content="#090909">${canonicalTag}${hreflangTags}
 ${socialMeta}
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->

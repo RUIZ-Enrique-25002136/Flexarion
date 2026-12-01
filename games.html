@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
   </script>
 
-  <title>Nos Jeux | Créations et projets du studio Flexarion</title>
-  <meta name="description" content="Découvrez Les Veilleurs de Brume, Neon Calanques et Lisière, les jeux originaux du studio indépendant Flexarion à Aix-en-Provence.">
+  <title>Les Jeux | Protocole Éclipse (Jeu d'histoire dystopique) & jeux en prod — Flexarion</title>
+  <meta name="description" content="Découvrez Protocole Éclipse, le grand jeu d'histoire dystopique mis en avant par Flexarion, ainsi que nos autres jeux en production dans le Secteur-09.">
+  <meta name="keywords" content="dystopique, jeu d'histoire, jeu d'histoire dystopique, jeu narratif indépendant, Protocole Éclipse, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://flexarion.timeoms.fr/games.html">
@@ -18,27 +19,29 @@
 
   <meta property="og:url" content="https://flexarion.timeoms.fr/games.html">
   <meta property="og:site_name" content="Flexarion">
-  <meta property="og:title" content="Nos Jeux | Créations et projets du studio Flexarion">
-  <meta property="og:description" content="Découvrez Les Veilleurs de Brume, Neon Calanques et Lisière, les jeux originaux du studio indépendant Flexarion à Aix-en-Provence.">
+  <meta property="og:title" content="Les Jeux | Protocole Éclipse (Jeu d'histoire dystopique) & jeux en prod — Flexarion">
+  <meta property="og:description" content="Découvrez Protocole Éclipse, le grand jeu d'histoire dystopique mis en avant par Flexarion, ainsi que nos autres jeux en production dans le Secteur-09.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Catalogue des jeux vidéo et projets du studio Flexarion.">
+  <meta property="og:image:alt" content="Catalogue des jeux d'histoire dystopiques en production du studio Flexarion.">
   <meta property="og:locale" content="fr_FR">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nos Jeux | Créations et projets du studio Flexarion">
-  <meta name="twitter:description" content="Découvrez Les Veilleurs de Brume, Neon Calanques et Lisière, les jeux originaux du studio indépendant Flexarion à Aix-en-Provence.">
+  <meta name="twitter:title" content="Les Jeux | Protocole Éclipse (Jeu d'histoire dystopique) & jeux en prod — Flexarion">
+  <meta name="twitter:description" content="Découvrez Protocole Éclipse, le grand jeu d'histoire dystopique mis en avant par Flexarion, ainsi que nos autres jeux en production dans le Secteur-09.">
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
-  <meta name="twitter:image:alt" content="Catalogue des jeux vidéo et projets du studio Flexarion.">
+  <meta name="twitter:image:alt" content="Catalogue des jeux d'histoire dystopiques en production du studio Flexarion.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,8 +68,8 @@
         "@type": "CollectionPage",
         "@id": "https://flexarion.timeoms.fr/games.html#webpage",
         "url": "https://flexarion.timeoms.fr/games.html",
-        "name": "Nos Jeux | Créations et projets du studio Flexarion",
-        "description": "Catalogue des projets de jeux vidéo du studio indépendant Flexarion à Aix-en-Provence.",
+        "name": "Les Jeux | Protocole Éclipse (Jeu d'histoire dystopique) & jeux en prod — Flexarion",
+        "description": "Jeu d'histoire dystopique principal Protocole Éclipse et autres jeux en production du studio Flexarion à Aix-en-Provence.",
         "isPartOf": { "@id": "https://flexarion.timeoms.fr/#website" },
         "about": { "@id": "https://flexarion.timeoms.fr/#organization" },
         "mainEntity": { "@id": "https://flexarion.timeoms.fr/games.html#game-list" },
@@ -75,18 +78,18 @@
       {
         "@type": "ItemList",
         "@id": "https://flexarion.timeoms.fr/games.html#game-list",
-        "name": "Jeux vidéo originaux de Flexarion",
+        "name": "Jeux dystopiques de Flexarion",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Les Veilleurs de Brume", "url": "https://flexarion.timeoms.fr/games/les-veilleurs-de-brume.html" },
-          { "@type": "ListItem", "position": 2, "name": "Neon Calanques", "url": "https://flexarion.timeoms.fr/games/neon-calanques.html" },
-          { "@type": "ListItem", "position": 3, "name": "Lisière", "url": "https://flexarion.timeoms.fr/games/lisiere.html" }
+          { "@type": "ListItem", "position": 1, "name": "Protocole Éclipse", "url": "https://flexarion.timeoms.fr/games/protocole-eclipse.html" },
+          { "@type": "ListItem", "position": 2, "name": "Signal Mort", "url": "https://flexarion.timeoms.fr/games/signal-mort.html" },
+          { "@type": "ListItem", "position": 3, "name": "Registre 404", "url": "https://flexarion.timeoms.fr/games/registre-404.html" }
         ]
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://flexarion.timeoms.fr/" },
-          { "@type": "ListItem", "position": 2, "name": "Nos jeux", "item": "https://flexarion.timeoms.fr/games.html" }
+          { "@type": "ListItem", "position": 2, "name": "Les jeux", "item": "https://flexarion.timeoms.fr/games.html" }
         ]
       }
     ]
@@ -96,8 +99,8 @@
   <!-- Scripts différés -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="js/config.js?v=36c787d5" defer></script>
-  <script src="js/main.js?v=31c60520" defer></script>
+  <script src="js/config.js?v=b8b926e7" defer></script>
+  <script src="js/main.js?v=718b057e" defer></script>
   <script src="js/animations.js?v=2db2a3f9" defer></script>
   <script src="js/filters.js?v=c04cd100" defer></script>
 </head>
@@ -125,9 +128,9 @@
       <nav class="main-nav" aria-label="Navigation principale">
         <ul class="main-nav__list">
           <li><a href="index.html" class="nav-link">Accueil</a></li>
-          <li><a href="studio.html" class="nav-link">Le studio</a></li>
-          <li><a href="games.html" class="nav-link" aria-current="page">Nos jeux</a></li>
+          <li><a href="games.html" class="nav-link" aria-current="page">Les jeux</a></li>
           <li><a href="devlog.html" class="nav-link">Devlog</a></li>
+          <li><a href="studio.html" class="nav-link">Le studio</a></li>
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -140,7 +143,7 @@
           <a href="en/games.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
         </nav>
         <a href="contact.html" class="btn btn--small header-cta" data-magnetic>
-          <span>Parler d’un projet</span>
+          <span>Parler du projet</span>
           <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
@@ -157,9 +160,9 @@
     <nav aria-label="Navigation mobile">
       <ul class="mobile-menu__list">
         <li><a href="index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Accueil</span></a></li>
-        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Le studio</span></a></li>
-        <li><a href="games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">03</span><span>Nos jeux</span></a></li>
-        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">02</span><span>Les jeux</span></a></li>
+        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Le studio</span></a></li>
         <li><a href="faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Crédits</span></a></li>
         <li><a href="press.html" class="mobile-menu__link" data-menu-item><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -169,7 +172,7 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Studio indépendant · Aix-en-Provence</p>
+          <p class="mono text-muted">Studio indépendant · Jeux d’histoire dystopiques · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Choix de la langue">
@@ -183,6 +186,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="YouTube de Flexarion (nouvel onglet)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Itch.io de Flexarion (nouvel onglet)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -195,21 +200,21 @@
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
           <ol>
             <li><a href="index.html">Accueil</a></li>
-            <li><span aria-current="page">Nos jeux</span></li>
+            <li><span aria-current="page">Les jeux</span></li>
           </ol>
         </nav>
 
         <h1 id="games-hero-title" class="page-hero__title">
-          <span class="page-hero__kicker">Créations vidéoludiques — Studio Flexarion</span>
+          <span class="page-hero__kicker">Jeu d'histoire dystopique — 1 gros jeu phare &amp; plusieurs titres en prod</span>
           <span class="page-hero__display" lang="en">
-            <span class="split-word"><span>SELECTED</span></span>
-            <span class="split-word"><span class="text-ember">WORLDS</span></span>
+            <span class="split-word"><span>DYSTOPIAN</span></span>
+            <span class="split-word"><span class="text-ember">ARCHIVE</span></span>
           </span>
         </h1>
 
         <div class="mt-10 grid gap-8 lg:grid-cols-12">
           <p class="lead lg:col-span-7" data-hero-fade>
-            Retrouvez ici l’ensemble des créations du studio Flexarion. Nos jeux étant encore en préparation, les fiches ci-dessous représentent des emplacements provisoires en attendant les annonces officielles.
+            Le studio met en avant un seul gros jeu d'histoire dystopique — <em>Protocole Éclipse</em> — tout en menant plusieurs jeux en production en parallèle dans le même univers sous surveillance.
           </p>
         </div>
       </div>
@@ -225,26 +230,25 @@
             <circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>
           </svg>
           <div>
-            <p><strong>Jeux en production :</strong> ces créations sont des concepts originaux de Flexarion. Les dates de sortie et plateformes définitives seront annoncées au fil du développement.</p>
+            <p><strong>Architecture de production :</strong> <em>Protocole Éclipse</em> (FLX-01) est notre seul gros jeu d'histoire dystopique mis en avant. <em>Signal Mort</em> et <em>Registre 404</em> sont également en production en parallèle, sur des formats plus courts dans le Secteur-09.</p>
           </div>
         </div>
 
         <div class="flex flex-col gap-6 md:flex-row md:items-center md:justify-between mb-10">
-          <h2 id="catalogue-heading" class="h-sub">Catalogue des projets</h2>
+          <h2 id="catalogue-heading" class="h-sub">Catalogue du Secteur-09</h2>
 
-          <!-- Barre de filtres (affichée uniquement lorsque JS est actif) -->
           <div class="filter-bar" role="group" aria-label="Filtrer les projets par statut" data-filter-group hidden>
             <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">
               <span>Tous</span>
               <span class="filter-btn__count">03</span>
             </button>
             <button type="button" class="filter-btn" data-filter="dev" aria-pressed="false">
-              <span>En développement</span>
-              <span class="filter-btn__count">01</span>
+              <span>En production</span>
+              <span class="filter-btn__count">03</span>
             </button>
             <button type="button" class="filter-btn" data-filter="soon" aria-pressed="false">
               <span>À venir</span>
-              <span class="filter-btn__count">02</span>
+              <span class="filter-btn__count">00</span>
             </button>
             <button type="button" class="filter-btn" data-filter="available" aria-pressed="false">
               <span>Disponibles</span>
@@ -256,8 +260,8 @@
         <p class="sr-only" aria-live="polite" data-filter-live>3 projets affichés — tous statuts confondus.</p>
 
         <div class="game-grid" data-filter-grid data-reveal-stagger>
-          <!-- Projet 01 -->
-          <article id="projet-01" class="game-card" data-status="dev" data-reveal>
+          <!-- FLX-01 : JEU PRINCIPAL -->
+          <article id="projet-01" class="game-card game-card--featured" data-status="dev" data-reveal>
             <div class="game-card__media">
               <img
                 src="assets/images/games/projet-01.webp"
@@ -265,27 +269,118 @@
                 height="1000"
                 loading="lazy"
                 decoding="async"
-                alt="Illustration de l'aventure narrative Les Veilleurs de Brume, jeu Flexarion en développement">
+                alt="Illustration de Protocole Éclipse, jeu dystopique principal en développement par Flexarion">
               <div class="game-card__badges">
-                <span class="tag">FLX-01</span>
-                <span class="status status--dev">En développement</span>
+                <span class="tag">FLX-01 · Jeu principal</span>
+                <span class="status status--dev">En production</span>
               </div>
             </div>
             <div class="game-card__body">
-              <h3 class="game-card__title">Les Veilleurs de Brume</h3>
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="badge-scale badge-scale--main">Gros jeu phare · 8–12 h</span>
+              </div>
+              <h3 class="game-card__title">Protocole Éclipse</h3>
               <p class="game-card__desc">
-                Une aventure narrative où une cartographe suit les lumières d’une cité engloutie et apprend à écouter la brume.
+                Jeu d'histoire dystopique et d'infiltration dans le Secteur-09 : exploitez les quatre minutes d’occultation nocturne pour infiltrer les monolithes et pirater la grille de surveillance.
               </p>
               <dl class="game-card__facts">
                 <dt>Genre</dt>
-                <dd>Aventure narrative</dd>
+                <dd>Jeu d'histoire dystopique</dd>
+                <dt>Moteur</dt>
+                <dd>Godot 4.3</dd>
                 <dt>Plateformes</dt>
-                <dd>PC</dd>
-                <dt>Statut</dt>
-                <dd>En développement</dd>
+                <dd>PC (T4 2027)</dd>
               </dl>
               <div class="game-card__footer flex flex-wrap items-center justify-between gap-3">
-                <a href="games/les-veilleurs-de-brume.html" class="link-arrow">
+                <a href="games/protocole-eclipse.html" class="link-arrow">
+                  <span>Voir la fiche complète</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="devlog.html#log-01" class="link-arrow">
+                  <span>Devlog</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FLX-02 : FORMAT COURT EN PROD -->
+          <article id="projet-02" class="game-card" data-status="dev" data-reveal>
+            <div class="game-card__media">
+              <img
+                src="assets/images/games/projet-02.webp"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                alt="Illustration géométrique violette de Signal Mort, jeu dystopique arcade en production par Flexarion">
+              <div class="game-card__badges">
+                <span class="tag">FLX-02 · Format court</span>
+                <span class="status status--dev">En production</span>
+              </div>
+            </div>
+            <div class="game-card__body">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="badge-scale">Format court · 1–2 h</span>
+              </div>
+              <h3 class="game-card__title">Signal Mort</h3>
+              <p class="game-card__desc">
+                Petit jeu nerveux d’infiltration arcade dans la fibre optique souterraine du Secteur-09 : esquivez les sondes de purge et extrayez des archives censurées en runs de 5 minutes.
+              </p>
+              <dl class="game-card__facts">
+                <dt>Genre</dt>
+                <dd>Arcade &amp; piratage rapide</dd>
+                <dt>Moteur</dt>
+                <dd>Godot 4</dd>
+                <dt>Plateformes</dt>
+                <dd>PC, Web (Itch.io)</dd>
+              </dl>
+              <div class="game-card__footer flex flex-wrap items-center justify-between gap-3">
+                <a href="games/signal-mort.html" class="link-arrow">
+                  <span>Voir la fiche du jeu</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+                <a href="devlog.html#log-02" class="link-arrow">
+                  <span>Devlog</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- FLX-03 : FORMAT COURT EN PROD -->
+          <article id="projet-03" class="game-card" data-status="dev" data-reveal>
+            <div class="game-card__media">
+              <img
+                src="assets/images/games/projet-03.webp"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+                alt="Illustration monochrome brutaliste de Registre 404, jeu d'histoire dystopique court en production par Flexarion">
+              <div class="game-card__badges">
+                <span class="tag">FLX-03 · Format court</span>
+                <span class="status status--dev">En production</span>
+              </div>
+            </div>
+            <div class="game-card__body">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="badge-scale">Micro-fiction · 60–90 min</span>
+              </div>
+              <h3 class="game-card__title">Registre 404</h3>
+              <p class="game-card__desc">
+                Petit jeu de puzzle bureaucratique et d’audit sonore : au 42e étage de la Tour des Archives, débrouillez les fréquences clandestines et choisissez quels appels censurer.
+              </p>
+              <dl class="game-card__facts">
+                <dt>Genre</dt>
+                <dd>Puzzle &amp; audit sonore</dd>
+                <dt>Moteur</dt>
+                <dd>Godot 4 + PipeWire</dd>
+                <dt>Plateformes</dt>
+                <dd>PC, Mobile</dd>
+              </dl>
+              <div class="game-card__footer flex flex-wrap items-center justify-between gap-3">
+                <a href="games/registre-404.html" class="link-arrow">
                   <span>Voir la fiche du jeu</span>
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
                 </a>
@@ -296,88 +391,13 @@
               </div>
             </div>
           </article>
-
-          <!-- Projet 02 -->
-          <article id="projet-02" class="game-card" data-status="soon" data-reveal>
-            <div class="game-card__media">
-              <img
-                src="assets/images/games/projet-02.webp"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-                alt="Illustration néon de Neon Calanques, jeu d'action Flexarion à venir">
-              <div class="game-card__badges">
-                <span class="tag">FLX-02</span>
-                <span class="status status--soon">À venir</span>
-              </div>
-            </div>
-            <div class="game-card__body">
-              <h3 class="game-card__title">Neon Calanques</h3>
-              <p class="game-card__desc">
-                Un roguelite nerveux où l’on traverse une Marseille futuriste, entre parkour solaire et créatures de lumière.
-              </p>
-              <dl class="game-card__facts">
-                <dt>Genre</dt>
-                <dd>Action roguelite</dd>
-                <dt>Plateformes</dt>
-                <dd>PC, consoles</dd>
-                <dt>Statut</dt>
-                <dd>À venir</dd>
-              </dl>
-              <div class="game-card__footer">
-                <a href="games/neon-calanques.html" class="link-arrow">
-                  <span>Voir la fiche du jeu</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Projet 03 -->
-          <article id="projet-03" class="game-card" data-status="soon" data-reveal>
-            <div class="game-card__media">
-              <img
-                src="assets/images/games/projet-03.webp"
-                width="800"
-                height="1000"
-                loading="lazy"
-                decoding="async"
-                alt="Illustration abstraite de Lisière, jeu de puzzle Flexarion à venir">
-              <div class="game-card__badges">
-                <span class="tag">FLX-03</span>
-                <span class="status status--soon">À venir</span>
-              </div>
-            </div>
-            <div class="game-card__body">
-              <h3 class="game-card__title">Lisière</h3>
-              <p class="game-card__desc">
-                Un puzzle contemplatif sur la frontière entre forêt et mémoire, construit autour de la lumière et du son.
-              </p>
-              <dl class="game-card__facts">
-                <dt>Genre</dt>
-                <dd>Puzzle contemplatif</dd>
-                <dt>Plateformes</dt>
-                <dd>PC, mobile</dd>
-                <dt>Statut</dt>
-                <dd>À venir</dd>
-              </dl>
-              <div class="game-card__footer">
-                <a href="games/lisiere.html" class="link-arrow">
-                  <span>Voir la fiche du jeu</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
         </div>
 
-        <!-- État vide lorsqu'un filtre ne contient aucun jeu -->
         <div class="empty-state mt-8" data-filter-empty hidden>
-          <p class="mono text-ember">Aucun titre disponible pour le moment</p>
-          <h3 class="h-sub mt-3">Nos premiers jeux sont encore en chantier</h3>
+          <p class="mono text-ember">Aucun titre téléchargeable pour le moment</p>
+          <h3 class="h-sub mt-3">Le Secteur-09 est encore en construction</h3>
           <p class="mt-3 text-muted max-w-xl mx-auto">
-            Aucun jeu vidéo de Flexarion n’est encore commercialisé ou téléchargeable. Suivez l’avancement de nos travaux dans le Devlog ou posez-nous vos questions directement.
+            <em>Protocole Éclipse</em> et nos petits jeux compagnons sont en développement interne. Suivez l’avancement dans le Devlog ou inscrivez-vous aux playtests privés.
           </p>
           <div class="mt-6 flex flex-wrap justify-center gap-4">
             <a href="devlog.html" class="btn btn--small">Lire le Devlog</a>
@@ -403,7 +423,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Studio indépendant de développement et création de jeux vidéo basé à Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Studio indépendant à Aix-en-Provence spécialisé dans le jeu d’histoire dystopique : un gros jeu phare (Protocole Éclipse) mis en avant et plusieurs titres en production.
           </p>
           <div class="social-list mt-6" aria-label="Réseaux sociaux de Flexarion">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Bluesky de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -414,6 +434,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -421,9 +445,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="studio.html">Le studio</a></li>
-            <li><a href="games.html" aria-current="page">Nos jeux</a></li>
+            <li><a href="games.html" aria-current="page">Les jeux</a></li>
             <li><a href="devlog.html">Devlog</a></li>
+            <li><a href="studio.html">Le studio</a></li>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="credits.html">Crédits</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -456,7 +480,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo à Aix-en-Provence. Tous droits réservés.</p>
+        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo dystopiques à Aix-en-Provence. Tous droits réservés.</p>
         <a href="#top" class="back-to-top">
           <span>Haut de page</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

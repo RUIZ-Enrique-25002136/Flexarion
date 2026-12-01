@@ -4,41 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
   </script>
 
-  <title>The Mist Watchers (Les Veilleurs de Brume) | Flexarion Game</title>
-  <meta name="description" content="The Mist Watchers is an atmospheric narrative adventure built in Godot 4.3 by Flexarion in Aix-en-Provence. Chart a cloud-drowned city and decode nocturnal beacons.">
+  <title>Eclipse Protocol (Protocole Éclipse) | Flagship Dystopian Game — Flexarion</title>
+  <meta name="description" content="Eclipse Protocol is Flexarion's flagship dystopian stealth thriller in Godot 4.3 (PC): orbital surveillance, diegetic grid hacking, and irreversible choices in Sector-09.">
+  <meta name="keywords" content="dystopian, story game, dystopian story game, narrative indie game, Eclipse Protocol, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
-  <link rel="canonical" href="https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html">
-  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/les-veilleurs-de-brume.html">
-  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html">
-  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/les-veilleurs-de-brume.html">
+  <link rel="canonical" href="https://flexarion.timeoms.fr/en/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
 
-  <meta property="og:url" content="https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html">
+  <meta property="og:url" content="https://flexarion.timeoms.fr/en/games/protocole-eclipse.html">
   <meta property="og:site_name" content="Flexarion">
-  <meta property="og:title" content="The Mist Watchers (Les Veilleurs de Brume) | Flexarion Game">
-  <meta property="og:description" content="The Mist Watchers is an atmospheric narrative adventure built in Godot 4.3 by Flexarion in Aix-en-Provence. Chart a cloud-drowned city and decode nocturnal beacons.">
+  <meta property="og:title" content="Eclipse Protocol (Protocole Éclipse) | Flagship Dystopian Game — Flexarion">
+  <meta property="og:description" content="Eclipse Protocol is Flexarion's flagship dystopian stealth thriller in Godot 4.3 (PC): orbital surveillance, diegetic grid hacking, and irreversible choices in Sector-09.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="The Mist Watchers — Independent narrative game by Flexarion.">
+  <meta property="og:image:alt" content="Eclipse Protocol — Independent dystopian game by Flexarion.">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="The Mist Watchers (Les Veilleurs de Brume) | Flexarion Game">
-  <meta name="twitter:description" content="The Mist Watchers is an atmospheric narrative adventure built in Godot 4.3 by Flexarion in Aix-en-Provence. Chart a cloud-drowned city and decode nocturnal beacons.">
+  <meta name="twitter:title" content="Eclipse Protocol (Protocole Éclipse) | Flagship Dystopian Game — Flexarion">
+  <meta name="twitter:description" content="Eclipse Protocol is Flexarion's flagship dystopian stealth thriller in Godot 4.3 (PC): orbital surveillance, diegetic grid hacking, and irreversible choices in Sector-09.">
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
-  <meta name="twitter:image:alt" content="The Mist Watchers — Independent narrative game by Flexarion.">
+  <meta name="twitter:image:alt" content="Eclipse Protocol — Independent dystopian game by Flexarion.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/en/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="../../css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="../../css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,11 +66,11 @@
     "@graph": [
       {
         "@type": "VideoGame",
-        "name": "The Mist Watchers",
-        "alternateName": "Les Veilleurs de Brume",
-        "url": "https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html",
-        "description": "Atmospheric narrative adventure built in Godot 4.3 where a night cartographer tracks beacons across a sunken city.",
-        "genre": "Narrative adventure",
+        "name": "Eclipse Protocol",
+        "alternateName": "Protocole Éclipse",
+        "url": "https://flexarion.timeoms.fr/en/games/protocole-eclipse.html",
+        "description": "Dystopian stealth thriller and systemic narrative game in Godot 4.3 set inside Sector-09 under orbital surveillance.",
+        "genre": "Dystopian stealth & narrative thriller",
         "gamePlatform": ["PC", "Windows", "Linux"],
         "applicationCategory": "Game",
         "datePublished": "2027-11-15",
@@ -80,7 +83,7 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://flexarion.timeoms.fr/en/index.html" },
           { "@type": "ListItem", "position": 2, "name": "Games", "item": "https://flexarion.timeoms.fr/en/games.html" },
-          { "@type": "ListItem", "position": 3, "name": "The Mist Watchers", "item": "https://flexarion.timeoms.fr/en/games/les-veilleurs-de-brume.html" }
+          { "@type": "ListItem", "position": 3, "name": "Eclipse Protocol", "item": "https://flexarion.timeoms.fr/en/games/protocole-eclipse.html" }
         ]
       }
     ]
@@ -90,8 +93,8 @@
   <!-- Scripts différés -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="../../js/config.js?v=36c787d5" defer></script>
-  <script src="../../js/main.js?v=31c60520" defer></script>
+  <script src="../../js/config.js?v=b8b926e7" defer></script>
+  <script src="../../js/main.js?v=718b057e" defer></script>
   <script src="../../js/animations.js?v=2db2a3f9" defer></script>
   <script src="../../js/wishlist.js?v=4146dc19" defer></script>
   <script src="../../js/lightbox.js?v=5e293a14" defer></script>
@@ -121,9 +124,9 @@
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="main-nav__list">
           <li><a href="../index.html" class="nav-link">Home</a></li>
-          <li><a href="../studio.html" class="nav-link">Studio</a></li>
           <li><a href="../games.html" class="nav-link" aria-current="page">Games</a></li>
           <li><a href="../devlog.html" class="nav-link">Devlog</a></li>
+          <li><a href="../studio.html" class="nav-link">Studio</a></li>
           <li><a href="../faq.html" class="nav-link">FAQ</a></li>
           <li><a href="../contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -131,9 +134,9 @@
 
       <div class="flex items-center gap-3">
         <nav class="lang-switch" aria-label="Language selector">
-          <a href="../../games/les-veilleurs-de-brume.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
+          <a href="../../games/protocole-eclipse.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../games/les-veilleurs-de-brume.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a href="../games/protocole-eclipse.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
         </nav>
         <a href="../contact.html" class="btn btn--small header-cta" data-magnetic>
           <span>Start a conversation</span>
@@ -153,9 +156,9 @@
     <nav aria-label="Mobile navigation">
       <ul class="mobile-menu__list">
         <li><a href="../index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Home</span></a></li>
-        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Studio</span></a></li>
-        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">03</span><span>Games</span></a></li>
-        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">02</span><span>Games</span></a></li>
+        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Studio</span></a></li>
         <li><a href="../faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="../credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Credits</span></a></li>
         <li><a href="../press.html" class="mobile-menu__link" data-menu-item><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -165,13 +168,13 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Independent studio · Aix-en-Provence</p>
+          <p class="mono text-muted">Independent studio · Dystopian story games · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Language selector">
-          <a href="../../games/les-veilleurs-de-brume.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
+          <a href="../../games/protocole-eclipse.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../games/les-veilleurs-de-brume.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a href="../games/protocole-eclipse.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
         </nav>
       </div>
       <div class="social-list">
@@ -179,6 +182,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on YouTube (new tab)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Itch.io (new tab)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -190,17 +195,24 @@
           <ol>
             <li><a href="../index.html">Home</a></li>
             <li><a href="../games.html">Games</a></li>
-            <li><span aria-current="page">The Mist Watchers</span></li>
+            <li><span aria-current="page">Eclipse Protocol</span></li>
           </ol>
         </nav>
 
         <h1 id="game-title" class="page-hero__title">
-          <span class="page-hero__kicker">FLX-01 · Flagship production · Godot 4.3</span>
+          <span class="page-hero__kicker">FLX-01 · Flagship dystopian game · Godot 4.3</span>
           <span class="page-hero__display">
-            <span class="split-word"><span>THE MIST</span></span>
-            <span class="split-word"><span class="text-ember">WATCHERS</span></span>
+            <span class="split-word"><span>ECLIPSE</span></span>
+            <span class="split-word"><span class="text-ember">PROTOCOL</span></span>
           </span>
         </h1>
+
+        <div class="dossier-strip mt-8" data-hero-fade>
+          <span>Dossier: <strong>FLX-01</strong></span>
+          <span>Theme: <strong>Dystopia · Total Surveillance</strong></span>
+          <span>Scope: <strong>Flagship Campaign (8–12 h)</strong></span>
+          <span>Target: <strong>Q4 2027 · PC</strong></span>
+        </div>
       </div>
     </section>
 
@@ -211,28 +223,31 @@
         <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
           <div class="lg:col-span-5">
             <figure class="media-frame aspect-[4/5]" data-mask-reveal>
-              <img src="../../assets/images/games/projet-01.webp" width="800" height="1000" alt="Artwork for The Mist Watchers" loading="eager">
-              <figcaption class="media-frame__caption tag">FLX-01 · In development</figcaption>
+              <img src="../../assets/images/games/projet-01.webp" width="800" height="1000" alt="Dystopian key art for Eclipse Protocol, flagship game by Flexarion" loading="eager">
+              <figcaption class="media-frame__caption tag">FLX-01 · Flagship game</figcaption>
             </figure>
           </div>
 
           <div class="lg:col-span-7 prose-flx" data-reveal>
-            <span class="status status--dev">In development · Target Q4 2027</span>
-            <h2 id="pitch-heading" class="h-sub mt-6">Listen to what the mist hides</h2>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="status status--dev">In production · Target Q4 2027</span>
+              <span class="badge-scale badge-scale--main">Flagship game</span>
+            </div>
+            <h2 id="pitch-heading" class="h-sub mt-6">Four minutes each night when the city forgets</h2>
             <p class="mt-4">
-              Perched atop limestone arches above a perpetual sea of clouds, the city of Ombrefalaise only reveals itself at dusk. Every night, ancient optical lighthouses ignite across its sunken districts, carving fleeting corridors through shifting fog that erases yesterday’s charts.
+              In 2089, the domed metropolis of Aurelia endures under the calibrated shadow of <em>the Eclipse</em>—an orbital disc regulating sunlight, heat, and curfews across Sector-09. The Central Authority scores every citizen via a live Compliance Index fed by sweeping optical monoliths and biometric checkpoints.
             </p>
             <p>
-              You play as Nara, a night cartographer equipped with an acoustic astrolabe and a prism lantern. By triangulating lighthouse beams and decoding resonant echoes left by vanished citizens, you choose which fragments of history survive in the Grand Atlas before the mist swallows them forever.
+              You play as <strong>Kaelen Varga</strong> (ID <code>09-441-K</code>), an optical relay technician. After discovering a synchronization flaw that blinds the city’s memory servers for four minutes every midnight, you slip off the grid: infiltrate monolithic control towers, hack surveillance relays diegetically, and decide which citizen dossiers to erase before artificial dawn returns.
             </p>
 
             <div class="mt-8 flex flex-wrap gap-4">
-              <button type="button" class="btn btn--primary" data-wishlist-btn="The Mist Watchers" data-magnetic>
+              <button type="button" class="btn btn--primary" data-wishlist-btn="Eclipse Protocol" data-magnetic>
                 <span>Add to Steam / Itch.io Wishlist</span>
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
               </button>
               <a href="../devlog.html#log-01" class="btn" data-magnetic>
-                <span>Read Godot 4 devlog</span>
+                <span>Read Godot 4.3 devlog</span>
               </a>
             </div>
           </div>
@@ -247,27 +262,27 @@
         <div class="section-head">
           <span class="eyebrow">01 / Gameplay pillars</span>
           <h2 id="pillars-heading" class="h-section mt-4" data-split>
-            Three pillars at the core
+            Infiltrate, override, decide
           </h2>
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-reveal-stagger>
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 01 · Dynamic cartography</span>
-            <h3 class="h-sub mt-3">Chart the city live</h3>
-            <p>Your map is never static: measure angles between beacons, sketch wind currents, and plot safe routes directly inside an interactive field journal.</p>
+            <span class="mono text-ember">Pillar 01 · Optical stealth</span>
+            <h3 class="h-sub mt-3">Read the blind spots</h3>
+            <p>Evade real-time volumetric searchlights, hug the cast shadows of brutalist monoliths, and time each crossing to the 4-minute midnight blackout window.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 02 · Light &amp; Wind</span>
-            <h3 class="h-sub mt-3">Carve through the fog</h3>
-            <p>Rotate belvedere mirrors to slice through wind-reactive volumetric mist, uncover forgotten walkways, and power ancient mechanical relays.</p>
+            <span class="mono text-ember">Pillar 02 · Diegetic hacking</span>
+            <h3 class="h-sub mt-3">Hijack the grid</h3>
+            <p>Jack into Authority kiosks to spoof citizen IDs, blind optical relays for ten seconds, or reroute audit drones without pulling away from the world.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 03 · Selective memory</span>
-            <h3 class="h-sub mt-3">Choose what endures</h3>
-            <p>Each expedition demands narrative choices: your lantern can only preserve a limited number of acoustic echoes, shaping the upper city’s fate.</p>
+            <span class="mono text-ember">Pillar 03 · Systemic consequences</span>
+            <h3 class="h-sub mt-3">The cost of dissent</h3>
+            <p>Every erased record or leaked transmission reshapes Sector-09: curfew strictness, patrol density, urban propaganda, and branching endings.</p>
           </article>
         </div>
       </div>
@@ -283,7 +298,7 @@
             </h2>
           </div>
           <p class="lead" data-reveal>
-            Engineered to run smoothly on modest hardware via a lean Forward+ pipeline in Godot 4.3.
+            Built on Godot 4.3 with an optimized Forward+ pipeline holding a locked 60 fps even in scenes dense with volumetric spotlights.
           </p>
         </div>
 
@@ -291,11 +306,11 @@
           <div class="contact-card" data-reveal>
             <p class="mono text-ember">Production overview</p>
             <dl class="specs-list">
+              <div class="specs-list__row"><dt>Format</dt><dd>Flagship title · Solo campaign (8–12 h)</dd></div>
               <div class="specs-list__row"><dt>Engine</dt><dd>Godot 4.3</dd></div>
               <div class="specs-list__row"><dt>Release window</dt><dd>Q4 2027 (estimated)</dd></div>
               <div class="specs-list__row"><dt>Platforms</dt><dd>PC (Windows, Linux)</dd></div>
               <div class="specs-list__row"><dt>Languages</dt><dd>English, French (audio &amp; text)</dd></div>
-              <div class="specs-list__row"><dt>Studio</dt><dd>Flexarion (Aix-en-Provence)</dd></div>
             </dl>
           </div>
 
@@ -326,37 +341,37 @@
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-lightbox-gallery data-reveal-stagger>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-lighthouse.svg" data-tag="Environment · Lighthouse" data-title="Archipelago Lighthouse — Night Exploration" data-desc="Optical triangulation between two belvederes above wind-reactive volumetric fog strata." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-sector09.svg" data-tag="Environment · Sector-09" data-title="Sector-09 — Orbital Sweep Under the Eclipse" data-desc="Brutalist Aurelia monoliths swept by optical surveillance searchlights during the artificial blackout cycle." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx01-lighthouse.svg" width="1200" height="750" alt="Archipelago Lighthouse — Night Exploration" loading="lazy">
+              <img src="../../assets/images/previews/flx01-sector09.svg" width="1200" height="750" alt="Sector-09 — Orbital Sweep Under the Eclipse" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Environment · Lighthouse</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Archipelago Lighthouse — Night Exploration</h3>
-              <p class="mt-2 text-sm text-muted">Optical triangulation between two belvederes above wind-reactive volumetric fog strata.</p>
+              <span class="mono text-ember">Environment · Sector-09</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Sector-09 — Orbital Sweep Under the Eclipse</h3>
+              <p class="mt-2 text-sm text-muted">Brutalist Aurelia monoliths swept by optical surveillance searchlights during the artificial blackout cycle.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-astrolabe.svg" data-tag="Interface · HUD" data-title="Minimalist HUD — Wind Compass &amp; Astrolabe" data-desc="Diegetic acoustic astrolabe displaying lighthouse bearings, 15 Hz wind vectors, and captured resonance." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-terminal.svg" data-tag="Interface · Diegetic Terminal" data-title="Override Console — Compliance Index &amp; Grid Hacking" data-desc="Diegetic terminal used to intercept optical cones, spoof citizen IDs, and track the 4-minute blackout window." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx01-astrolabe.svg" width="1200" height="750" alt="Minimalist HUD — Wind Compass &amp; Astrolabe" loading="lazy">
+              <img src="../../assets/images/previews/flx01-terminal.svg" width="1200" height="750" alt="Override Console — Compliance Index &amp; Grid Hacking" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Interface · HUD</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Minimalist HUD — Wind Compass & Astrolabe</h3>
-              <p class="mt-2 text-sm text-muted">Diegetic acoustic astrolabe displaying lighthouse bearings, 15 Hz wind vectors, and captured resonance.</p>
+              <span class="mono text-ember">Interface · Diegetic Terminal</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Override Console — Compliance Index & Grid Hacking</h3>
+              <p class="mt-2 text-sm text-muted">Diegetic terminal used to intercept optical cones, spoof citizen IDs, and track the 4-minute blackout window.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-cliffs.svg" data-tag="Study · Art Direction" data-title="Environment Study — Mist-Shrouded Cliffs" data-desc="Composition study of Ombrefalaise’s limestone arches and backlit silhouette readability." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx01-monolith.svg" data-tag="Stealth · 03:59 Window" data-title="Relay Corridor — Blind-Spot Traversal" data-desc="Architecture and silhouette readability study: laser tripwires, cast shadows, and acoustic dead zones inside the relay viaduct." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx01-cliffs.svg" width="1200" height="750" alt="Environment Study — Mist-Shrouded Cliffs" loading="lazy">
+              <img src="../../assets/images/previews/flx01-monolith.svg" width="1200" height="750" alt="Relay Corridor — Blind-Spot Traversal" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Study · Art Direction</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Environment Study — Mist-Shrouded Cliffs</h3>
-              <p class="mt-2 text-sm text-muted">Composition study of Ombrefalaise’s limestone arches and backlit silhouette readability.</p>
+              <span class="mono text-ember">Stealth · 03:59 Window</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Relay Corridor — Blind-Spot Traversal</h3>
+              <p class="mt-2 text-sm text-muted">Architecture and silhouette readability study: laser tripwires, cast shadows, and acoustic dead zones inside the relay viaduct.</p>
             </div>
           </button>
         </div>
@@ -374,8 +389,8 @@
           </div>
           <div class="mt-5 grid gap-6 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-8">
-              <h2 id="related-devlog-heading" class="h-sub">Generating Wind-Reactive Volumetric Fog in Godot 4</h2>
-              <p class="mt-3 text-muted max-w-2xl">The Mist Watchers: technical deep dive on 3D Worley-Perlin density shaders, 15 Hz wind vector fields, and lighthouse lighting in Godot 4.3.</p>
+              <h2 id="related-devlog-heading" class="h-sub">Volumetric Surveillance Cones and Dynamic Blind Spots in Godot 4.3</h2>
+              <p class="mt-3 text-muted max-w-2xl">Eclipse Protocol (flagship game): technical breakdown of our optical sweep shaders, real-time monolith occlusion, and the 4-minute blackout cycle running at 60 fps.</p>
             </div>
             <div class="lg:col-span-4 lg:flex lg:justify-end">
               <a href="../devlog.html#log-01" class="btn" data-magnetic>
@@ -390,17 +405,34 @@
 
     <hr class="rule">
 
+    <section class="section section--tight" aria-labelledby="companion-heading">
+      <div class="container-flx">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">Shared universe · Short formats</span>
+            <h2 id="companion-heading" class="h-sub mt-3">Explore smaller games set in Sector-09</h2>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <a href="signal-mort.html" class="btn btn--small">FLX-02 · Dead Signal (Arcade)</a>
+            <a href="registre-404.html" class="btn btn--small">FLX-03 · Registry 404 (Puzzle)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
     <section class="section section--tight" aria-labelledby="newsletter-heading">
       <div class="container-flx">
         <div class="newsletter-box">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
-              <span class="eyebrow">Newsletter &amp; Playtests</span>
+              <span class="eyebrow">Transmission &amp; Private Playtests</span>
               <h2 id="newsletter-heading" class="h-sub mt-4" style="font-size: clamp(1.6rem, 3vw, 2.4rem);">
-                Follow development &amp; access private demos
+                Intercept Eclipse Protocol updates &amp; test builds
               </h2>
               <p class="mt-3 text-muted max-w-xl">
-                One concise dispatch per major milestone: devlog notes on The Mist Watchers, playtest invitations, and release dates. Zero spam.
+                One concise dispatch per milestone: devlog breakdowns on Eclipse Protocol, early access to our small companion games, and playtest invites. Zero spam.
               </p>
             </div>
             <div class="lg:col-span-6">
@@ -455,7 +487,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Independent game development studio based in Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Independent game studio in Aix-en-Provence crafting dystopian story games: one flagship title (Eclipse Protocol) in the spotlight with several games in production.
           </p>
           <div class="social-list mt-6" aria-label="Flexarion social channels">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Bluesky (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -466,6 +498,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -473,9 +509,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="../index.html">Home</a></li>
-            <li><a href="../studio.html">Studio</a></li>
             <li><a href="../games.html" aria-current="page">Games</a></li>
             <li><a href="../devlog.html">Devlog</a></li>
+            <li><a href="../studio.html">Studio</a></li>
             <li><a href="../faq.html">FAQ</a></li>
             <li><a href="../credits.html">Credits</a></li>
             <li><a href="../contact.html">Contact</a></li>
@@ -508,7 +544,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Independent game studio in Aix-en-Provence. All rights reserved.</p>
+        <p>© <span data-year>2026</span> Flexarion — Independent dystopian game studio in Aix-en-Provence. All rights reserved.</p>
         <a href="#top" class="back-to-top">
           <span>Back to top</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

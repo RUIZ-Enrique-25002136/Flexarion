@@ -8,11 +8,11 @@
   "canonical": "devlog.html",
   "frPath": "devlog.html",
   "enPath": "en/devlog.html",
-  "title": "Devlog | Journal technique du studio Flexarion",
-  "description": "Notes techniques du studio Flexarion : brouillard volumétrique dans Godot 4, rendu cel-shaded dans Unreal Engine 5 et architecture sonore procédurale.",
+  "title": "Devlog | Journal technique — Protocole Éclipse & petits jeux Flexarion",
+  "description": "Notes techniques du studio Flexarion : cônes de surveillance volumétriques dans Protocole Éclipse, direction artistique brutaliste sur Signal Mort et synthèse DSP radio sur Registre 404.",
   "ogImageAlt": "Devlog — Journal technique du studio Flexarion.",
   "sitemap": { "changefreq": "weekly", "priority": "0.8" },
-  "jsonLd": "  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Blog\",\n        \"@id\": \"https://flexarion.timeoms.fr/devlog.html#webpage\",\n        \"url\": \"https://flexarion.timeoms.fr/devlog.html\",\n        \"name\": \"Devlog | Journal technique du studio Flexarion\",\n        \"description\": \"Notes techniques et journal de développement du studio indépendant Flexarion.\",\n        \"isPartOf\": { \"@id\": \"https://flexarion.timeoms.fr/#website\" },\n        \"publisher\": { \"@id\": \"https://flexarion.timeoms.fr/#organization\" },\n        \"inLanguage\": \"fr-FR\"\n      },\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Accueil\", \"item\": \"https://flexarion.timeoms.fr/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Devlog\", \"item\": \"https://flexarion.timeoms.fr/devlog.html\" }\n        ]\n      }\n    ]\n  }"
+  "jsonLd": "  {\n    \"@context\": \"https://schema.org\",\n    \"@graph\": [\n      {\n        \"@type\": \"Blog\",\n        \"@id\": \"https://flexarion.timeoms.fr/devlog.html#webpage\",\n        \"url\": \"https://flexarion.timeoms.fr/devlog.html\",\n        \"name\": \"Devlog | Journal technique — Protocole Éclipse & petits jeux Flexarion\",\n        \"description\": \"Notes techniques et journal de développement autour de Protocole Éclipse et des petits jeux dystopiques de Flexarion.\",\n        \"isPartOf\": { \"@id\": \"https://flexarion.timeoms.fr/#website\" },\n        \"publisher\": { \"@id\": \"https://flexarion.timeoms.fr/#organization\" },\n        \"inLanguage\": \"fr-FR\"\n      },\n      {\n        \"@type\": \"BreadcrumbList\",\n        \"itemListElement\": [\n          { \"@type\": \"ListItem\", \"position\": 1, \"name\": \"Accueil\", \"item\": \"https://flexarion.timeoms.fr/\" },\n          { \"@type\": \"ListItem\", \"position\": 2, \"name\": \"Devlog\", \"item\": \"https://flexarion.timeoms.fr/devlog.html\" }\n        ]\n      }\n    ]\n  }"
 }
 -->
 <body id="top">
@@ -33,7 +33,7 @@
         </nav>
 
         <h1 id="devlog-hero-title" class="page-hero__title">
-          <span class="page-hero__kicker">Journal technique — Coulisses de production</span>
+          <span class="page-hero__kicker">Journal technique — Coulisses du Secteur-09</span>
           <span class="page-hero__display" lang="en">
             <span class="split-word"><span>STUDIO</span></span>
             <span class="split-word"><span class="text-ember">DEVLOG</span></span>
@@ -42,7 +42,7 @@
 
         <div class="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p class="lead lg:col-span-7" data-hero-fade>
-            Carnets d’ingénierie et de direction artistique rédigés par Timéo, Hugo et Enrique sur le développement de <em>Les Veilleurs de Brume</em> et nos prototypes R&amp;D.
+            Carnets d’ingénierie et de direction artistique rédigés par Timéo, Hugo et Enrique autour de notre jeu dystopique principal <em>Protocole Éclipse</em> et de nos deux petits jeux compagnons.
           </p>
           <div class="lg:col-span-5 lg:flex lg:justify-end" data-hero-fade>
             <a href="feed.xml" class="btn btn--small" data-no-transition>
@@ -65,17 +65,17 @@
           <article id="log-03" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #03</span>
-              <span class="status status--soon">FLX-03 · Lisière</span>
+              <span class="status status--soon">FLX-03 · Registre 404 (Petit jeu)</span>
               <time class="mono text-muted" datetime="2026-11-10">10 novembre 2026</time>
               <span class="mono text-muted">Par Enrique Ruiz</span>
             </div>
-            <h3 class="h-sub mt-5">Architecture sonore procédurale et nappes synthétiques minimalistes</h3>
+            <h3 class="h-sub mt-5">Synthèse DSP, brouillage radio et déduction sonore dans Godot 4</h3>
             <div class="prose-flx mt-4">
               <p>
-                Dans <a href="games/lisiere.html"><strong>Lisière</strong></a>, la musique n’est pas une piste WAV pré-enregistrée : chaque pierre acoustique posée dans une clairière agit comme un nœud DSP pilotant en temps réel un graphe de synthèse additive (ondes sinusoïdales désaccordées, filtre passe-bas résonant et ligne à retard modulée) sous Godot 4 et PipeWire.
+                Dans notre petit jeu narratif <a href="games/registre-404.html"><strong>Registre 404</strong></a>, le brouillage radio n’est pas un simple bruitage pré-mixé : chaque transmission interceptée traverse en temps réel un graphe DSP (générateur de bruit blanc, filtre passe-bande résonant et modulateur d’interférences) sous Godot 4 et PipeWire.
               </p>
               <p>
-                Lorsque le joueur s’approche de l’accord cible d’une énigme, les battements de phase s’alignent progressivement sur une quinte juste avant d’ouvrir le passage végétal. Ce système consomme moins de 1,8 % de temps CPU sur un cœur standard et garantit une continuité organique sans coupure entre les zones.
+                Lorsque l’opérateur tourne le cadran d’accord vers la fréquence clandestine, le filtre isole progressivement la bande vocale autour de 1,4 kHz et révèle les indices cachés dans le grésillement. L’ensemble consomme moins de 1,4 % de CPU sur un cœur standard, parfait pour une micro-expérience fluide sur PC comme sur mobile.
               </p>
             </div>
           </article>
@@ -83,17 +83,17 @@
           <article id="log-02" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #02</span>
-              <span class="status status--soon">FLX-02 · Neon Calanques</span>
+              <span class="status status--soon">FLX-02 · Signal Mort (Petit jeu)</span>
               <time class="mono text-muted" datetime="2026-10-14">14 octobre 2026</time>
               <span class="mono text-muted">Par Hugo Banti</span>
             </div>
-            <h3 class="h-sub mt-5">Direction artistique : traduire la lumière des calanques méditerranéennes en rendu cell-shaded</h3>
+            <h3 class="h-sub mt-5">Direction artistique brutaliste : lisibilité haute vitesse pour un petit jeu d’infiltration arcade</h3>
             <div class="prose-flx mt-4">
               <p>
-                Pour le prototype <a href="games/neon-calanques.html"><strong>Neon Calanques</strong></a> sous Unreal Engine 5, nous voulions éviter l’écueil d’une science-fiction générique grise. Nous sommes partis de relevés photographiques des falaises de Sormiou à midi : un calcaire presque aveuglant découpé par des ombres franches bleu cobalt.
+                Pour notre capsule arcade <a href="games/signal-mort.html"><strong>Signal Mort</strong></a>, née d’une game jam interne de 72 heures, la priorité absolue était la lecture instantanée à haute vitesse. Nous avons éliminé toute texture superflue pour ne garder que des couloirs géométriques brutalistes et trois valeurs chromatiques codées : noir absolu pour le décor, violet pulse pour les trajets sûrs, orange électrique pour les zones de purge.
               </p>
               <p>
-                En post-traitement, un buffer personnalisé quantifie la luminance en trois paliers nets tout en préservant l’émission HDR des enseignes et créatures de néon. Le contour d’encre est calculé par détection d’écarts de normales et de profondeur, puis affiné en fonction de la vitesse du parkour pour garder les silhouettes lisibles à haute vélocité.
+                Chaque sonde d’audit projette un motif géométrique distinct (triangle linéaire, onde radiale ou faisceau prédictif), permettant au joueur d’anticiper son prochain dash sans jamais lire un texte d’interface en plein run.
               </p>
             </div>
           </article>
@@ -101,17 +101,17 @@
           <article id="log-01" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #01</span>
-              <span class="status status--dev">FLX-01 · Les Veilleurs de Brume</span>
+              <span class="status status--dev">FLX-01 · Protocole Éclipse (Jeu principal)</span>
               <time class="mono text-muted" datetime="2026-09-18">18 septembre 2026</time>
               <span class="mono text-muted">Par Timéo Morsilli</span>
             </div>
-            <h3 class="h-sub mt-5">Générer un brouillard volumétrique réactif au vent dans Godot 4</h3>
+            <h3 class="h-sub mt-5">Cônes de surveillance volumétriques et angles morts dynamiques dans Godot 4.3</h3>
             <div class="prose-flx mt-4">
               <p>
-                Sur <a href="games/les-veilleurs-de-brume.html"><strong>Les Veilleurs de Brume</strong></a>, le brouillard n’est pas un simple décor : c’est l’obstacle principal de la navigation. Nous utilisons le <code>FogMaterial</code> volumétrique de Godot 4.3 couplé à un texture-3D de bruit de Worley-Perlin échantillonnée le long d’un champ de vecteurs de vent calculé côté CPU à 15 Hz.
+                Sur notre jeu principal <a href="games/protocole-eclipse.html"><strong>Protocole Éclipse</strong></a>, la lumière est littéralement votre ennemie. Chaque tour de balayage du Secteur-09 projette un cône volumétrique sous Godot 4.3 couplé à un shader de densité et à une shadow-map dédiée qui calcule en temps réel les zones d’ombre exactes derrière les monolithes brutalistes.
               </p>
               <p>
-                Quand Nara oriente le faisceau d’un phare ou sa lanterne à prisme, un volume d’occlusion négatif creuse localement la densité du brouillard et déclenche un gradient de diffusion chaude. En limitant les pas de raymarching à 48 froxels avec reprojection temporelle, la scène tient les 60 ips stables sur une GTX 1060.
+                Lorsque Kaelen pirate une borne de relais pendant la fenêtre d’occultation de minuit, le faisceau décroît avec une inertie thermique réaliste avant de couper le capteur d’alerte. En limitant le raymarching à 48 froxels avec reprojection temporelle, les scènes denses du Secteur-09 tiennent les 60 ips constants sur une GTX 1060.
               </p>
             </div>
           </article>
