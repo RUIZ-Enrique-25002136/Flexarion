@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
   </script>
 
-  <title>Devlog | Technical Engineering Log — Flexarion Studio</title>
-  <meta name="description" content="Technical devlog by Flexarion Studio: wind-reactive volumetric fog in Godot 4, cel-shaded Mediterranean lighting in UE5, and procedural audio synthesis.">
+  <title>Devlog | Engineering Log — Eclipse Protocol & Small Games — Flexarion</title>
+  <meta name="description" content="Technical devlog by Flexarion Studio: volumetric surveillance cones in Eclipse Protocol, brutalist readability in Dead Signal, and live radio DSP in Registry 404.">
+  <meta name="keywords" content="dystopian, story game, dystopian story game, narrative indie game, Eclipse Protocol, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://flexarion.timeoms.fr/en/devlog.html">
@@ -18,8 +19,8 @@
 
   <meta property="og:url" content="https://flexarion.timeoms.fr/en/devlog.html">
   <meta property="og:site_name" content="Flexarion">
-  <meta property="og:title" content="Devlog | Technical Engineering Log — Flexarion Studio">
-  <meta property="og:description" content="Technical devlog by Flexarion Studio: wind-reactive volumetric fog in Godot 4, cel-shaded Mediterranean lighting in UE5, and procedural audio synthesis.">
+  <meta property="og:title" content="Devlog | Engineering Log — Eclipse Protocol & Small Games — Flexarion">
+  <meta property="og:description" content="Technical devlog by Flexarion Studio: volumetric surveillance cones in Eclipse Protocol, brutalist readability in Dead Signal, and live radio DSP in Registry 404.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -29,16 +30,18 @@
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Devlog | Technical Engineering Log — Flexarion Studio">
-  <meta name="twitter:description" content="Technical devlog by Flexarion Studio: wind-reactive volumetric fog in Godot 4, cel-shaded Mediterranean lighting in UE5, and procedural audio synthesis.">
+  <meta name="twitter:title" content="Devlog | Engineering Log — Eclipse Protocol & Small Games — Flexarion">
+  <meta name="twitter:description" content="Technical devlog by Flexarion Studio: volumetric surveillance cones in Eclipse Protocol, brutalist readability in Dead Signal, and live radio DSP in Registry 404.">
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta name="twitter:image:alt" content="Flexarion Studio Technical Devlog.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/en/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="../css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="../css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -65,7 +68,7 @@
         "@type": "Blog",
         "@id": "https://flexarion.timeoms.fr/en/devlog.html#webpage",
         "url": "https://flexarion.timeoms.fr/en/devlog.html",
-        "name": "Devlog | Technical Engineering Log — Flexarion Studio",
+        "name": "Devlog | Engineering Log — Eclipse Protocol & Small Games — Flexarion",
         "isPartOf": { "@id": "https://flexarion.timeoms.fr/#website" },
         "publisher": { "@id": "https://flexarion.timeoms.fr/#organization" },
         "inLanguage": "en-US"
@@ -84,8 +87,8 @@
   <!-- Scripts différés -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="../js/config.js?v=36c787d5" defer></script>
-  <script src="../js/main.js?v=31c60520" defer></script>
+  <script src="../js/config.js?v=b8b926e7" defer></script>
+  <script src="../js/main.js?v=718b057e" defer></script>
   <script src="../js/animations.js?v=2db2a3f9" defer></script>
   <script src="../js/newsletter.js?v=b9e270c9" defer></script>
 </head>
@@ -113,9 +116,9 @@
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="main-nav__list">
           <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="studio.html" class="nav-link">Studio</a></li>
           <li><a href="games.html" class="nav-link">Games</a></li>
           <li><a href="devlog.html" class="nav-link" aria-current="page">Devlog</a></li>
+          <li><a href="studio.html" class="nav-link">Studio</a></li>
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -145,9 +148,9 @@
     <nav aria-label="Mobile navigation">
       <ul class="mobile-menu__list">
         <li><a href="index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Home</span></a></li>
-        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Studio</span></a></li>
-        <li><a href="games.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Games</span></a></li>
-        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="games.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Games</span></a></li>
+        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Studio</span></a></li>
         <li><a href="faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Credits</span></a></li>
         <li><a href="press.html" class="mobile-menu__link" data-menu-item><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -157,7 +160,7 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Independent studio · Aix-en-Provence</p>
+          <p class="mono text-muted">Independent studio · Dystopian story games · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Language selector">
@@ -171,6 +174,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on YouTube (new tab)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Itch.io (new tab)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -187,7 +192,7 @@
         </nav>
 
         <h1 id="devlog-hero-title" class="page-hero__title">
-          <span class="page-hero__kicker">Technical log — Behind the scenes</span>
+          <span class="page-hero__kicker">Technical log — Behind Sector-09</span>
           <span class="page-hero__display">
             <span class="split-word"><span>STUDIO</span></span>
             <span class="split-word"><span class="text-ember">DEVLOG</span></span>
@@ -196,7 +201,7 @@
 
         <div class="mt-10 grid gap-8 lg:grid-cols-12 lg:items-end">
           <p class="lead lg:col-span-7" data-hero-fade>
-            Engineering and art direction dispatches by Timéo, Hugo, and Enrique covering <em>The Mist Watchers</em> and our internal R&amp;D prototypes.
+            Engineering and art direction dispatches by Timéo, Hugo, and Enrique covering our flagship dystopian title <em>Eclipse Protocol</em> and our two smaller companion games.
           </p>
           <div class="lg:col-span-5 lg:flex lg:justify-end" data-hero-fade>
             <a href="feed.xml" class="btn btn--small" data-no-transition>
@@ -218,17 +223,17 @@
           <article id="log-03" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #03</span>
-              <span class="status status--soon">FLX-03 · Lisière</span>
+              <span class="status status--soon">FLX-03 · Registry 404 (Small game)</span>
               <time class="mono text-muted" datetime="2026-11-10">November 10, 2026</time>
               <span class="mono text-muted">By Enrique Ruiz</span>
             </div>
-            <h3 class="h-sub mt-5">Procedural Audio Architecture and Minimalist Synth Pads</h3>
+            <h3 class="h-sub mt-5">DSP Synthesis, Radio Jamming, and Audio Deduction in Godot 4</h3>
             <div class="prose-flx mt-4">
               <p>
-                In <a href="games/lisiere.html"><strong>Lisière</strong></a>, music is never a static pre-recorded WAV loop: every acoustic stone placed in a forest clearing acts as a live DSP node driving an additive synthesis graph (detuned sine oscillators, resonant low-pass filter, and modulated delay line) powered by Godot 4 and PipeWire.
+                In our small narrative game <a href="games/registre-404.html"><strong>Registry 404</strong></a>, radio jamming is never a baked audio file: every intercepted broadcast flows through a live DSP graph (white-noise generator, resonant bandpass filter, and interference modulator) powered by Godot 4 and PipeWire.
               </p>
               <p>
-                As the player approaches a puzzle’s harmonic solution, phase beating settles cleanly into a pure fifth before parting the canopy. The whole synth graph uses under 1.8% of a single CPU core and preserves seamless musical continuity between clearings.
+                As the operator sweeps the tuning dial toward a clandestine frequency, the filter isolates the voice band around 1.4 kHz and pulls hidden clues out of static. The entire graph runs in under 1.4% of a single CPU core—ideal for a lightweight experience across PC and mobile.
               </p>
             </div>
           </article>
@@ -236,17 +241,17 @@
           <article id="log-02" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #02</span>
-              <span class="status status--soon">FLX-02 · Neon Calanques</span>
+              <span class="status status--soon">FLX-02 · Dead Signal (Small game)</span>
               <time class="mono text-muted" datetime="2026-10-14">October 14, 2026</time>
               <span class="mono text-muted">By Hugo Banti</span>
             </div>
-            <h3 class="h-sub mt-5">Art Direction: Translating Mediterranean Calanques Light into Cel-Shading</h3>
+            <h3 class="h-sub mt-5">Brutalist Art Direction: High-Speed Readability for a Compact Arcade Stealth Game</h3>
             <div class="prose-flx mt-4">
               <p>
-                For the <a href="games/neon-calanques.html"><strong>Neon Calanques</strong></a> prototype in Unreal Engine 5, we wanted to avoid generic grey sci-fi tropes. We started from noon photo studies of Marseille’s Sormiou cliffs: blinding white limestone sliced by crisp cobalt-blue cast shadows.
+                For our compact arcade capsule <a href="games/signal-mort.html"><strong>Dead Signal</strong></a>, born during a 72-hour internal jam, instant readability at top speed came first. We stripped away surface clutter in favor of stark brutalist corridors and three functional color codes: obsidian ink for structure, pulse violet for safe lanes, and alert ember for purge threats.
               </p>
               <p>
-                Our custom post-process pass quantizes diffuse luminance into three sharp steps while keeping HDR bloom intact on neon signage and light wisps. Ink outlines combine depth and normal-edge discontinuities, dynamically thinning during high-speed parkour so silhouettes stay readable at full momentum.
+                Each audit probe telegraphs a distinct geometric silhouette—linear sweep, radial ring, or predictive lock—so players plan their next dash purely by eye without reading HUD text mid-run.
               </p>
             </div>
           </article>
@@ -254,17 +259,17 @@
           <article id="log-01" class="devlog-card" data-reveal>
             <div class="devlog-card__meta">
               <span class="tag">LOG #01</span>
-              <span class="status status--dev">FLX-01 · The Mist Watchers</span>
+              <span class="status status--dev">FLX-01 · Eclipse Protocol (Flagship)</span>
               <time class="mono text-muted" datetime="2026-09-18">September 18, 2026</time>
               <span class="mono text-muted">By Timéo Morsilli</span>
             </div>
-            <h3 class="h-sub mt-5">Generating Wind-Reactive Volumetric Fog in Godot 4</h3>
+            <h3 class="h-sub mt-5">Volumetric Surveillance Cones and Dynamic Blind Spots in Godot 4.3</h3>
             <div class="prose-flx mt-4">
               <p>
-                In <a href="games/les-veilleurs-de-brume.html"><strong>The Mist Watchers</strong></a>, fog is not mere set dressing—it is the core navigation obstacle. We pair Godot 4.3’s volumetric <code>FogMaterial</code> with a 3D Worley-Perlin noise texture advected along a 15 Hz CPU wind vector field.
+                In our flagship game <a href="games/protocole-eclipse.html"><strong>Eclipse Protocol</strong></a>, light itself is the adversary. Every sweeping tower in Sector-09 projects a volumetric cone in Godot 4.3 paired with a custom density shader and dedicated shadow map that computes exact blind spots behind brutalist monoliths in real time.
               </p>
               <p>
-                When Nara aims a lighthouse mirror or her prism lantern, a negative-density occlusion volume carves straight through the mist while injecting a warm scattering gradient. Capping froxel raymarching at 48 steps with temporal reprojection holds a steady 60 fps on a GTX 1060.
+                When Kaelen overrides a relay kiosk during the midnight blackout window, the beam cools down with realistic thermal falloff before disabling the alert sensor. Capping froxel raymarching at 48 steps with temporal reprojection holds a steady 60 fps on a GTX 1060.
               </p>
             </div>
           </article>
@@ -279,12 +284,12 @@
         <div class="newsletter-box">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
-              <span class="eyebrow">Newsletter &amp; Playtests</span>
+              <span class="eyebrow">Transmission &amp; Private Playtests</span>
               <h2 id="newsletter-heading" class="h-sub mt-4" style="font-size: clamp(1.6rem, 3vw, 2.4rem);">
-                Follow development &amp; access private demos
+                Intercept Eclipse Protocol updates &amp; test builds
               </h2>
               <p class="mt-3 text-muted max-w-xl">
-                One concise dispatch per major milestone: devlog notes on The Mist Watchers, playtest invitations, and release dates. Zero spam.
+                One concise dispatch per milestone: devlog breakdowns on Eclipse Protocol, early access to our small companion games, and playtest invites. Zero spam.
               </p>
             </div>
             <div class="lg:col-span-6">
@@ -340,7 +345,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Independent game development studio based in Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Independent game studio in Aix-en-Provence crafting dystopian story games: one flagship title (Eclipse Protocol) in the spotlight with several games in production.
           </p>
           <div class="social-list mt-6" aria-label="Flexarion social channels">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Bluesky (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -351,6 +356,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -358,9 +367,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="studio.html">Studio</a></li>
             <li><a href="games.html">Games</a></li>
             <li><a href="devlog.html" aria-current="page">Devlog</a></li>
+            <li><a href="studio.html">Studio</a></li>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="credits.html">Credits</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -393,7 +402,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Independent game studio in Aix-en-Provence. All rights reserved.</p>
+        <p>© <span data-year>2026</span> Flexarion — Independent dystopian game studio in Aix-en-Provence. All rights reserved.</p>
         <a href="#top" class="back-to-top">
           <span>Back to top</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

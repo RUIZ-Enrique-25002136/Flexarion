@@ -213,8 +213,8 @@ Site officiel : ${SITE_URL}
 Contact : ${SITE_DATA.contact.email}
 Fondateurs : ${SITE_DATA.team.timeo.name} (${SITE_DATA.team.timeo.role}), ${SITE_DATA.team.hugo.name} (${SITE_DATA.team.hugo.role}), ${SITE_DATA.team.enrique.name} (${SITE_DATA.team.enrique.role})
 
-Jeux :
-${SITE_DATA.games.map((g) => `- ${g.name} / ${g.nameEn} (${g.code}) — ${g.genre} (${g.platforms.join(' / ')}, ${g.engine}, ${g.releaseWindowFr})`).join('\n')}
+Jeux (thème dystopique) :
+${SITE_DATA.games.map((g) => `- [${g.scaleLabelFr}] ${g.name} / ${g.nameEn} (${g.code}) — ${g.genre} (${g.platforms.join(' / ')}, ${g.engine}, ${g.releaseWindowFr})`).join('\n')}
 
 Palette officielle :
 - Noir profond (Ink) : #090909
@@ -320,8 +320,8 @@ function generateFeed(lang = 'fr') {
   const devlogUrl = isEn ? `${SITE_URL}/en/devlog.html` : `${SITE_URL}/devlog.html`;
   const selfUrl = isEn ? `${SITE_URL}/en/feed.xml` : `${SITE_URL}/feed.xml`;
   const desc = isEn
-    ? 'Engineering notes, cel-shading art direction, and procedural audio architecture from independent studio Flexarion (Aix-en-Provence).'
-    : 'Notes techniques de développement, direction artistique et architecture sonore du studio indépendant Flexarion (Aix-en-Provence).';
+    ? 'Engineering dispatches on our flagship dystopian stealth game Eclipse Protocol and smaller companion games (Dead Signal, Registry 404) by Flexarion (Aix-en-Provence).'
+    : 'Notes techniques de développement autour de notre jeu dystopique principal Protocole Éclipse et de nos petits jeux parallèles (Signal Mort, Registre 404) par Flexarion (Aix-en-Provence).';
 
   const items = SITE_DATA.devlogs
     .map((entry) => {

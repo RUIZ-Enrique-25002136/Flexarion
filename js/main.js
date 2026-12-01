@@ -182,6 +182,7 @@
   function initPageTransitions() {
     var curtain = document.querySelector('.page-curtain');
     if (!curtain) return;
+    var disableCurtain = window.matchMedia('(max-width: 1023.98px), (hover: none) and (pointer: coarse)');
     var leaving = false;
     var enterTimer = null;
 
@@ -193,7 +194,9 @@
       root.classList.remove('pt-enter');
     }
 
-    if (root.classList.contains('pt-enter')) {
+    if (disableCurtain.matches) {
+      clearEnterState();
+    } else if (root.classList.contains('pt-enter')) {
       enterTimer = window.setTimeout(clearEnterState, 1000);
       curtain.addEventListener('animationend', function onEnterEnd(ev) {
         if (ev.animationName === 'flx-curtain-out') {
@@ -207,13 +210,13 @@
     window.addEventListener('pageshow', function (e) {
       leaving = false;
       root.classList.remove('pt-leave');
-      if (e.persisted) clearEnterState();
+      if (e.persisted || disableCurtain.matches) clearEnterState();
     });
 
     document.addEventListener('click', function (e) {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       var link = e.target.closest('a[href]');
-      if (!link || reduceMotion.matches || leaving) return;
+      if (!link || reduceMotion.matches || disableCurtain.matches || leaving) return;
       if (link.target && link.target !== '_self') return;
       if (link.hasAttribute('download') || link.hasAttribute('data-no-transition')) return;
 

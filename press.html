@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js','anim-fallback');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js','anim-fallback');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}})();
   </script>
 
   <title>Press Kit | Ressources presse & identité Flexarion</title>
   <meta name="description" content="Dossier de presse officiel du studio indépendant Flexarion (Aix-en-Provence) : fiches descriptives, logotypes, palette officielle et archive téléchargeable.">
+  <meta name="keywords" content="dystopique, jeu d'histoire, jeu d'histoire dystopique, jeu narratif indépendant, Protocole Éclipse, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
   <link rel="canonical" href="https://flexarion.timeoms.fr/press.html">
@@ -34,11 +35,13 @@
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta name="twitter:image:alt" content="Press Kit officiel du studio Flexarion.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -83,8 +86,8 @@
   </script>
 
   <!-- Scripts différés -->
-  <script src="js/config.js?v=36c787d5" defer></script>
-  <script src="js/main.js?v=31c60520" defer></script>
+  <script src="js/config.js?v=b8b926e7" defer></script>
+  <script src="js/main.js?v=718b057e" defer></script>
   <script src="js/press.js?v=9295ffd2" defer></script>
 </head>
 <body id="top">
@@ -111,9 +114,9 @@
       <nav class="main-nav" aria-label="Navigation principale">
         <ul class="main-nav__list">
           <li><a href="index.html" class="nav-link">Accueil</a></li>
-          <li><a href="studio.html" class="nav-link">Le studio</a></li>
-          <li><a href="games.html" class="nav-link">Nos jeux</a></li>
+          <li><a href="games.html" class="nav-link">Les jeux</a></li>
           <li><a href="devlog.html" class="nav-link">Devlog</a></li>
+          <li><a href="studio.html" class="nav-link">Le studio</a></li>
           <li><a href="faq.html" class="nav-link">FAQ</a></li>
           <li><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -126,7 +129,7 @@
           <a href="en/press.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
         </nav>
         <a href="contact.html" class="btn btn--small header-cta" data-magnetic>
-          <span>Parler d’un projet</span>
+          <span>Parler du projet</span>
           <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
@@ -143,9 +146,9 @@
     <nav aria-label="Navigation mobile">
       <ul class="mobile-menu__list">
         <li><a href="index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Accueil</span></a></li>
-        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Le studio</span></a></li>
-        <li><a href="games.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Nos jeux</span></a></li>
-        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="games.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Les jeux</span></a></li>
+        <li><a href="devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Le studio</span></a></li>
         <li><a href="faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Crédits</span></a></li>
         <li><a href="press.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -155,7 +158,7 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Studio indépendant · Aix-en-Provence</p>
+          <p class="mono text-muted">Studio indépendant · Jeux d’histoire dystopiques · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Choix de la langue">
@@ -169,6 +172,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="YouTube de Flexarion (nouvel onglet)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Itch.io de Flexarion (nouvel onglet)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -231,6 +236,10 @@
             <span>Télécharger le Press Kit (.zip)</span>
             <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>
           </a>
+          <a href="README.html" class="btn btn--ghost">
+            <span>Dossier de communication (HTML)</span>
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -267,7 +276,7 @@
                 <button type="button" class="copy-btn" data-copy-target="bio-short">Copier</button>
               </div>
               <p id="bio-short" class="mt-4 text-bone/90">
-                Flexarion est un studio indépendant de développement de jeux vidéo basé à Aix-en-Provence (France), fondé par Timéo Morsilli, Hugo Banti et Enrique Ruiz.
+                Flexarion est un studio indépendant basé à Aix-en-Provence (France), fondé par Timéo Morsilli, Hugo Banti et Enrique Ruiz, consacré aux jeux dystopiques autour de Protocole Éclipse.
               </p>
             </div>
 
@@ -277,7 +286,7 @@
                 <button type="button" class="copy-btn" data-copy-target="bio-long">Copier</button>
               </div>
               <p id="bio-long" class="mt-4 text-bone/90">
-                Basé à Aix-en-Provence en Provence-Alpes-Côte d’Azur, Flexarion est un studio indépendant français dédié à la création d’expériences vidéoludiques singulières. Réunissant développement logiciel, modélisation 3D et direction artistique, l’équipe développe trois créations originales : Les Veilleurs de Brume, Neon Calanques et Lisière.
+                Basé à Aix-en-Provence en Provence-Alpes-Côte d’Azur, Flexarion est un studio indépendant français spécialisé dans les univers dystopiques systémiques. Réunissant ingénierie Godot, modélisation 3D brutaliste et design audio procédural, l’équipe concentre sa production sur son jeu principal d’infiltration Protocole Éclipse, accompagné de deux petits jeux compagnons dans le même univers : Signal Mort et Registre 404.
               </p>
             </div>
           </div>
@@ -382,7 +391,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Studio indépendant de développement et création de jeux vidéo basé à Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Studio indépendant à Aix-en-Provence spécialisé dans le jeu d’histoire dystopique : un gros jeu phare (Protocole Éclipse) mis en avant et plusieurs titres en production.
           </p>
           <div class="social-list mt-6" aria-label="Réseaux sociaux de Flexarion">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Bluesky de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -393,6 +402,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -400,9 +413,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="studio.html">Le studio</a></li>
-            <li><a href="games.html">Nos jeux</a></li>
+            <li><a href="games.html">Les jeux</a></li>
             <li><a href="devlog.html">Devlog</a></li>
+            <li><a href="studio.html">Le studio</a></li>
             <li><a href="faq.html">FAQ</a></li>
             <li><a href="credits.html">Crédits</a></li>
             <li><a href="contact.html">Contact</a></li>
@@ -435,7 +448,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo à Aix-en-Provence. Tous droits réservés.</p>
+        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo dystopiques à Aix-en-Provence. Tous droits réservés.</p>
         <a href="#top" class="back-to-top">
           <span>Haut de page</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

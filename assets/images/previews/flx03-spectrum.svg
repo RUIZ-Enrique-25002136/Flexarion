@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Analyseur Spectral — Débrouillage radio en direct">
+  <rect width="1200" height="750" fill="#090909"/>
+  <text x="56" y="72" fill="#A3A3A3" font-family="monospace" font-size="20" letter-spacing="4">FLX-03 // GRAPHE DSP · GODOT 4 + PIPEWIRE</text>
+  <!-- Grid background -->
+  <g stroke="#F4F2ED" stroke-opacity="0.08" stroke-width="1">
+    <line x1="80" y1="180" x2="1120" y2="180"/><line x1="80" y1="280" x2="1120" y2="280"/>
+    <line x1="80" y1="380" x2="1120" y2="380"/><line x1="80" y1="480" x2="1120" y2="480"/>
+    <line x1="80" y1="580" x2="1120" y2="580"/>
+    <line x1="260" y1="140" x2="260" y2="610"/><line x1="480" y1="140" x2="480" y2="610"/>
+    <line x1="700" y1="140" x2="700" y2="610"/><line x1="920" y1="140" x2="920" y2="610"/>
+  </g>
+  <!-- Bandpass window highlight -->
+  <rect x="480" y="140" width="220" height="470" fill="#FF5A1F" fill-opacity="0.12" stroke="#FF5A1F" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Static noise waveform -->
+  <polyline points="80,480 120,455 155,505 190,462 230,492 270,458 310,498 355,465 400,488 445,460 480,475 510,360 545,250 585,205 625,245 660,340 700,472 745,455 790,495 840,468 890,492 945,455 1000,495 1060,465 1120,482" fill="none" stroke="#F4F2ED" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Isolated voice harmonic curve -->
+  <path d="M480 475 Q540 210 590 195 T700 472" fill="none" stroke="#FF5A1F" stroke-width="4"/>
+  <circle cx="590" cy="195" r="7" fill="#FF5A1F"/>
+  <text x="498" y="176" fill="#FF5A1F" font-family="monospace" font-size="16" letter-spacing="2">BANDE VOIX · 1.4 KHZ</text>
+  <text x="80" y="665" fill="#F4F2ED" font-family="monospace" font-size="16" letter-spacing="2">FILTRE PASSE-BANDE ACTIF · BRUIT BLANC -28 DB · CHARGE CPU 1.4 %</text>
+</svg>

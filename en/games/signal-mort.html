@@ -4,41 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
   </script>
 
-  <title>Lisière | Flexarion Game</title>
-  <meta name="description" content="Lisière is a contemplative acoustic puzzle game built in Godot 4 by independent studio Flexarion in Aix-en-Provence.">
+  <title>Dead Signal (Signal Mort) | Small Dystopian Arcade Game — Flexarion</title>
+  <meta name="description" content="Dead Signal is a compact dystopian arcade stealth and fast-hacking game set in the Eclipse Protocol universe, built in Godot 4 by Flexarion.">
+  <meta name="keywords" content="dystopian, story game, dystopian story game, narrative indie game, Eclipse Protocol, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
-  <link rel="canonical" href="https://flexarion.timeoms.fr/en/games/lisiere.html">
-  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/lisiere.html">
-  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/lisiere.html">
-  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/lisiere.html">
+  <link rel="canonical" href="https://flexarion.timeoms.fr/en/games/signal-mort.html">
+  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/signal-mort.html">
+  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/signal-mort.html">
+  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/signal-mort.html">
 
-  <meta property="og:url" content="https://flexarion.timeoms.fr/en/games/lisiere.html">
+  <meta property="og:url" content="https://flexarion.timeoms.fr/en/games/signal-mort.html">
   <meta property="og:site_name" content="Flexarion">
-  <meta property="og:title" content="Lisière | Flexarion Game">
-  <meta property="og:description" content="Lisière is a contemplative acoustic puzzle game built in Godot 4 by independent studio Flexarion in Aix-en-Provence.">
+  <meta property="og:title" content="Dead Signal (Signal Mort) | Small Dystopian Arcade Game — Flexarion">
+  <meta property="og:description" content="Dead Signal is a compact dystopian arcade stealth and fast-hacking game set in the Eclipse Protocol universe, built in Godot 4 by Flexarion.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Lisière — Independent game by Flexarion.">
+  <meta property="og:image:alt" content="Dead Signal — Small dystopian arcade game by Flexarion.">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Lisière | Flexarion Game">
-  <meta name="twitter:description" content="Lisière is a contemplative acoustic puzzle game built in Godot 4 by independent studio Flexarion in Aix-en-Provence.">
+  <meta name="twitter:title" content="Dead Signal (Signal Mort) | Small Dystopian Arcade Game — Flexarion">
+  <meta name="twitter:description" content="Dead Signal is a compact dystopian arcade stealth and fast-hacking game set in the Eclipse Protocol universe, built in Godot 4 by Flexarion.">
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
-  <meta name="twitter:image:alt" content="Lisière — Independent game by Flexarion.">
+  <meta name="twitter:image:alt" content="Dead Signal — Small dystopian arcade game by Flexarion.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/en/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="../../css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="../../css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,14 +66,15 @@
     "@graph": [
       {
         "@type": "VideoGame",
-        "name": "Lisière",
-        "url": "https://flexarion.timeoms.fr/en/games/lisiere.html",
-        "description": "Contemplative puzzle game in Godot 4 on the border between forest and memory, built around procedural audio synthesis and light.",
-        "genre": "Contemplative puzzle",
-        "gamePlatform": ["PC", "Mobile"],
+        "name": "Dead Signal",
+        "alternateName": "Signal Mort",
+        "url": "https://flexarion.timeoms.fr/en/games/signal-mort.html",
+        "description": "Compact dystopian arcade stealth and fast hacking game set inside Sector-09's underground fiber corridors.",
+        "genre": "Arcade stealth & fast hacking",
+        "gamePlatform": ["PC", "Web"],
         "applicationCategory": "Game",
-        "datePublished": "2028-09-10",
-        "releaseDate": "2028-09-10",
+        "datePublished": "2027-06-20",
+        "releaseDate": "2027-06-20",
         "author": { "@type": "Organization", "name": "Flexarion", "url": "https://flexarion.timeoms.fr/" },
         "inLanguage": "en-US"
       },
@@ -79,7 +83,7 @@
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://flexarion.timeoms.fr/en/index.html" },
           { "@type": "ListItem", "position": 2, "name": "Games", "item": "https://flexarion.timeoms.fr/en/games.html" },
-          { "@type": "ListItem", "position": 3, "name": "Lisière", "item": "https://flexarion.timeoms.fr/en/games/lisiere.html" }
+          { "@type": "ListItem", "position": 3, "name": "Dead Signal", "item": "https://flexarion.timeoms.fr/en/games/signal-mort.html" }
         ]
       }
     ]
@@ -89,8 +93,8 @@
   <!-- Scripts différés -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="../../js/config.js?v=36c787d5" defer></script>
-  <script src="../../js/main.js?v=31c60520" defer></script>
+  <script src="../../js/config.js?v=b8b926e7" defer></script>
+  <script src="../../js/main.js?v=718b057e" defer></script>
   <script src="../../js/animations.js?v=2db2a3f9" defer></script>
   <script src="../../js/wishlist.js?v=4146dc19" defer></script>
   <script src="../../js/lightbox.js?v=5e293a14" defer></script>
@@ -120,9 +124,9 @@
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="main-nav__list">
           <li><a href="../index.html" class="nav-link">Home</a></li>
-          <li><a href="../studio.html" class="nav-link">Studio</a></li>
           <li><a href="../games.html" class="nav-link" aria-current="page">Games</a></li>
           <li><a href="../devlog.html" class="nav-link">Devlog</a></li>
+          <li><a href="../studio.html" class="nav-link">Studio</a></li>
           <li><a href="../faq.html" class="nav-link">FAQ</a></li>
           <li><a href="../contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -130,9 +134,9 @@
 
       <div class="flex items-center gap-3">
         <nav class="lang-switch" aria-label="Language selector">
-          <a href="../../games/lisiere.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
+          <a href="../../games/signal-mort.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../games/lisiere.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a href="../games/signal-mort.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
         </nav>
         <a href="../contact.html" class="btn btn--small header-cta" data-magnetic>
           <span>Start a conversation</span>
@@ -152,9 +156,9 @@
     <nav aria-label="Mobile navigation">
       <ul class="mobile-menu__list">
         <li><a href="../index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Home</span></a></li>
-        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Studio</span></a></li>
-        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">03</span><span>Games</span></a></li>
-        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">02</span><span>Games</span></a></li>
+        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Studio</span></a></li>
         <li><a href="../faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="../credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Credits</span></a></li>
         <li><a href="../press.html" class="mobile-menu__link" data-menu-item><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -164,13 +168,13 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Independent studio · Aix-en-Provence</p>
+          <p class="mono text-muted">Independent studio · Dystopian story games · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Language selector">
-          <a href="../../games/lisiere.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
+          <a href="../../games/signal-mort.html" class="lang-switch__item" lang="fr" hreflang="fr">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../games/lisiere.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a href="../games/signal-mort.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="en" hreflang="en" aria-current="true">EN</a>
         </nav>
       </div>
       <div class="social-list">
@@ -178,6 +182,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on YouTube (new tab)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Itch.io (new tab)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -189,16 +195,24 @@
           <ol>
             <li><a href="../index.html">Home</a></li>
             <li><a href="../games.html">Games</a></li>
-            <li><span aria-current="page">Lisière</span></li>
+            <li><span aria-current="page">Dead Signal</span></li>
           </ol>
         </nav>
 
         <h1 id="game-title" class="page-hero__title">
-          <span class="page-hero__kicker">FLX-03 · R&amp;D Prototype · Godot 4</span>
+          <span class="page-hero__kicker">FLX-02 · Companion small game · Godot 4</span>
           <span class="page-hero__display">
-            <span class="split-word"><span>LISIÈRE</span></span>
+            <span class="split-word"><span>DEAD</span></span>
+            <span class="split-word"><span class="text-ember">SIGNAL</span></span>
           </span>
         </h1>
+
+        <div class="dossier-strip mt-8" data-hero-fade>
+          <span>Dossier: <strong>FLX-02</strong></span>
+          <span>Format: <strong>Small game · 5–10 min runs</strong></span>
+          <span>Universe: <strong>Sector-09 Sub-Grid</strong></span>
+          <span>Target: <strong>2027 · PC / Web</strong></span>
+        </div>
       </div>
     </section>
 
@@ -209,28 +223,31 @@
         <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
           <div class="lg:col-span-5">
             <figure class="media-frame aspect-[4/5]" data-mask-reveal>
-              <img src="../../assets/images/games/projet-03.webp" width="800" height="1000" alt="Artwork for Lisière" loading="eager">
-              <figcaption class="media-frame__caption tag">FLX-03 · Future exploration</figcaption>
+              <img src="../../assets/images/games/projet-02.webp" width="800" height="1000" alt="Geometric violet artwork for Dead Signal, small dystopian arcade game by Flexarion" loading="eager">
+              <figcaption class="media-frame__caption tag">FLX-02 · Small game</figcaption>
             </figure>
           </div>
 
           <div class="lg:col-span-7 prose-flx" data-reveal>
-            <span class="status status--soon">Exploration · Target 2028</span>
-            <h2 id="pitch-heading" class="h-sub mt-6">Memory grows toward the light</h2>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="status status--soon">Small project · Target 2027</span>
+              <span class="badge-scale">Small game · Short format</span>
+            </div>
+            <h2 id="pitch-heading" class="h-sub mt-6">Breach the firewall before the purge</h2>
             <p class="mt-4">
-              At the edge of a quiet pine forest and a village abandoned forty years ago, the trees respond to acoustic frequencies like living tuning forks. Every clearing holds a frozen memory waiting to be harmonized.
+              Born from an internal studio jam during <a href="protocole-eclipse.html"><strong>Eclipse Protocol</strong></a> pre-production, <em>Dead Signal</em> is a punchy, replayable arcade capsule set inside the buried fiber-optic arteries of Sector-09.
             </p>
             <p>
-              With no dialogue boxes and no timers, <em>Lisière</em> invites you to reposition acoustic stones, part the canopy to let sunbeams fall, and compose an organic polyphony that slowly unveils the shape of a vanished place.
+              Steer a rogue data packet hurtling down closing geometric tunnels. Dodge sweeping audit probes, time razor-thin signal jams, and extract censored archive shards before forced disconnection. A tight small-scale experience built for quick sessions on PC or right in the browser.
             </p>
 
             <div class="mt-8 flex flex-wrap gap-4">
-              <button type="button" class="btn btn--primary" data-wishlist-btn="Lisière" data-magnetic>
-                <span>Add to Steam / Itch.io Wishlist</span>
+              <button type="button" class="btn btn--primary" data-wishlist-btn="Dead Signal" data-magnetic>
+                <span>Follow release on Itch.io / Steam</span>
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
               </button>
-              <a href="../devlog.html#log-03" class="btn" data-magnetic>
-                <span>Read audio devlog</span>
+              <a href="../devlog.html#log-02" class="btn" data-magnetic>
+                <span>Read art direction devlog</span>
               </a>
             </div>
           </div>
@@ -245,27 +262,27 @@
         <div class="section-head">
           <span class="eyebrow">01 / Gameplay pillars</span>
           <h2 id="pillars-heading" class="h-section mt-4" data-split>
-            Listen to solve
+            Compact, tense, replayable
           </h2>
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-reveal-stagger>
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 01 · Spatial resonance</span>
-            <h3 class="h-sub mt-3">Sound as mechanics</h3>
-            <p>Each standing stone modulates the pitch, filter cutoff, and reverb of a live synth pad to guide you toward harmonic alignment.</p>
+            <span class="mono text-ember">Pillar 01 · 5-minute runs</span>
+            <h3 class="h-sub mt-3">Zero filler</h3>
+            <p>One button to dash, one button to jam signals. Every run lasts only minutes yet rewards razor-sharp routing and leaderboard mastery.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 02 · Living botany</span>
-            <h3 class="h-sub mt-3">Reactive clearings</h3>
-            <p>Foliage blooms or retracts based on sunlight angles and acoustic harmony, uncovering hidden trails across the woods.</p>
+            <span class="mono text-ember">Pillar 02 · Brutal readability</span>
+            <h3 class="h-sub mt-3">Extreme contrast</h3>
+            <p>Obsidian ink, pulse violet, and alert ember strip geometry down to pure silhouette clarity so threats read instantly at top speed.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pillar 03 · Wordless narrative</span>
-            <h3 class="h-sub mt-3">Zero mandatory text</h3>
-            <p>The story unfolds strictly through light, ruin topography, and the forest’s musical evolution—universally readable in any language.</p>
+            <span class="mono text-ember">Pillar 03 · Shared lore</span>
+            <h3 class="h-sub mt-3">Shards of Sector-09</h3>
+            <p>Every extracted packet unlocks a brief Central Authority memo illuminating the dystopian backstory of <em>Eclipse Protocol</em>.</p>
           </article>
         </div>
       </div>
@@ -277,11 +294,11 @@
           <div>
             <span class="eyebrow">02 / Technical sheet</span>
             <h2 id="specs-heading" class="h-section mt-4" data-split>
-              Specs &amp; Requirements
+              Specs &amp; Format
             </h2>
           </div>
           <p class="lead" data-reveal>
-            Built in Godot 4 with a lightweight procedural audio engine tailored for both desktop and touch devices.
+            A lightweight Godot 4 side game built to run smoothly on any laptop or directly in a WebGL browser on Itch.io.
           </p>
         </div>
 
@@ -289,22 +306,22 @@
           <div class="contact-card" data-reveal>
             <p class="mono text-ember">Production overview</p>
             <dl class="specs-list">
+              <div class="specs-list__row"><dt>Format</dt><dd>Small indie game (1–2 h + score attack)</dd></div>
               <div class="specs-list__row"><dt>Engine</dt><dd>Godot 4</dd></div>
-              <div class="specs-list__row"><dt>Target window</dt><dd>2028 (post-FLX-01)</dd></div>
-              <div class="specs-list__row"><dt>Platforms</dt><dd>PC, Mobile (iOS / Android)</dd></div>
-              <div class="specs-list__row"><dt>Languages</dt><dd>English, French (UI)</dd></div>
-              <div class="specs-list__row"><dt>Studio</dt><dd>Flexarion (Aix-en-Provence)</dd></div>
+              <div class="specs-list__row"><dt>Target window</dt><dd>2027 (ahead of FLX-01)</dd></div>
+              <div class="specs-list__row"><dt>Platforms</dt><dd>PC (Windows, Linux), Web (Itch.io)</dd></div>
+              <div class="specs-list__row"><dt>Languages</dt><dd>English, French</dd></div>
             </dl>
           </div>
 
           <div class="contact-card" data-reveal>
             <p class="mono text-ember">Estimated minimum PC specs</p>
             <dl class="specs-list">
-              <div class="specs-list__row"><dt>OS</dt><dd>Windows 10 · macOS 12 · Linux</dd></div>
+              <div class="specs-list__row"><dt>OS</dt><dd>Windows 10 · Linux · WebGL 2 browser</dd></div>
               <div class="specs-list__row"><dt>CPU</dt><dd>Dual-core 2.0 GHz</dd></div>
               <div class="specs-list__row"><dt>Memory</dt><dd>4 GB RAM</dd></div>
-              <div class="specs-list__row"><dt>GPU</dt><dd>Intel Iris Xe / Vulkan compatible</dd></div>
-              <div class="specs-list__row"><dt>Storage</dt><dd>2 GB available space</dd></div>
+              <div class="specs-list__row"><dt>GPU</dt><dd>Integrated GPU (Vulkan / OpenGL 3.3)</dd></div>
+              <div class="specs-list__row"><dt>Storage</dt><dd>500 MB</dd></div>
             </dl>
           </div>
         </div>
@@ -324,37 +341,37 @@
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-lightbox-gallery data-reveal-stagger>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx03-clearing.svg" data-tag="Puzzle · Clearing" data-title="Tuning-Fork Clearing — Harmonic Resonance" data-desc="Acoustic standing stones aligning sunbeams through the canopy to awaken dormant flora." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx02-corridor.svg" data-tag="Arcade · Fiber Corridor" data-title="Purge Corridor — Rogue Packet Injection" data-desc="High-speed geometric data tunnels beneath Sector-09, dodging closing firewall partitions." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx03-clearing.svg" width="1200" height="750" alt="Tuning-Fork Clearing — Harmonic Resonance" loading="lazy">
+              <img src="../../assets/images/previews/flx02-corridor.svg" width="1200" height="750" alt="Purge Corridor — Rogue Packet Injection" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Puzzle · Clearing</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Tuning-Fork Clearing — Harmonic Resonance</h3>
-              <p class="mt-2 text-sm text-muted">Acoustic standing stones aligning sunbeams through the canopy to awaken dormant flora.</p>
+              <span class="mono text-ember">Arcade · Fiber Corridor</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Purge Corridor — Rogue Packet Injection</h3>
+              <p class="mt-2 text-sm text-muted">High-speed geometric data tunnels beneath Sector-09, dodging closing firewall partitions.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx03-dsp.svg" data-tag="Audio · DSP Graph" data-title="Audio Graph — Live Additive Synthesis" data-desc="Procedural audio graph visualization in Godot 4 and PipeWire: phase beats locking into a pure fifth." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx02-probes.svg" data-tag="Systems · Sentinels" data-title="Audit Probes — Three Detection Archetypes" data-desc="Readable sweep patterns: linear tracer, radial scanner, and predictive lock built for tight 5-minute runs." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx03-dsp.svg" width="1200" height="750" alt="Audio Graph — Live Additive Synthesis" loading="lazy">
+              <img src="../../assets/images/previews/flx02-probes.svg" width="1200" height="750" alt="Audit Probes — Three Detection Archetypes" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Audio · DSP Graph</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Audio Graph — Live Additive Synthesis</h3>
-              <p class="mt-2 text-sm text-muted">Procedural audio graph visualization in Godot 4 and PipeWire: phase beats locking into a pure fifth.</p>
+              <span class="mono text-ember">Systems · Sentinels</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Audit Probes — Three Detection Archetypes</h3>
+              <p class="mt-2 text-sm text-muted">Readable sweep patterns: linear tracer, radial scanner, and predictive lock built for tight 5-minute runs.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx03-ruins.svg" data-tag="Narrative · Ruins" data-title="Hamlet Edge — Reactive Botany" data-desc="Gradual architectural memory revealed with each solved chord, with zero text or timers." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../../assets/images/previews/flx02-firewall.svg" data-tag="Arena · Central Node" data-title="Central Node — Firewall Overload" data-desc="Final extraction sequence where every recovered censored packet accelerates the purge wave behind the player." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../../assets/images/previews/flx03-ruins.svg" width="1200" height="750" alt="Hamlet Edge — Reactive Botany" loading="lazy">
+              <img src="../../assets/images/previews/flx02-firewall.svg" width="1200" height="750" alt="Central Node — Firewall Overload" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Inspect ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Narrative · Ruins</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Hamlet Edge — Reactive Botany</h3>
-              <p class="mt-2 text-sm text-muted">Gradual architectural memory revealed with each solved chord, with zero text or timers.</p>
+              <span class="mono text-ember">Arena · Central Node</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Central Node — Firewall Overload</h3>
+              <p class="mt-2 text-sm text-muted">Final extraction sequence where every recovered censored packet accelerates the purge wave behind the player.</p>
             </div>
           </button>
         </div>
@@ -365,18 +382,18 @@
       <div class="container-flx">
         <div class="devlog-card" data-reveal>
           <div class="devlog-card__meta">
-            <span class="tag">FLX-03 · LOG #03</span>
+            <span class="tag">FLX-02 · LOG #02</span>
             <span class="eyebrow">Latest related devlog dispatch</span>
-            <time class="mono text-muted" datetime="2026-11-10">November 10, 2026</time>
-            <span class="mono text-muted">By Enrique Ruiz</span>
+            <time class="mono text-muted" datetime="2026-10-14">October 14, 2026</time>
+            <span class="mono text-muted">By Hugo Banti</span>
           </div>
           <div class="mt-5 grid gap-6 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-8">
-              <h2 id="related-devlog-heading" class="h-sub">Procedural Audio Architecture and Minimalist Synth Pads</h2>
-              <p class="mt-3 text-muted max-w-2xl">Lisière: how every puzzle stone drives a live additive synth graph and resonant low-pass filter in Godot 4 and PipeWire.</p>
+              <h2 id="related-devlog-heading" class="h-sub">Brutalist Art Direction: High-Speed Readability for a Compact Arcade Stealth Game</h2>
+              <p class="mt-3 text-muted max-w-2xl">Dead Signal (short capsule): designing high-contrast geometric data tunnels (obsidian ink, pulse violet, and alert ember) for instant silhouette readability mid-run.</p>
             </div>
             <div class="lg:col-span-4 lg:flex lg:justify-end">
-              <a href="../devlog.html#log-03" class="btn" data-magnetic>
+              <a href="../devlog.html#log-02" class="btn" data-magnetic>
                 <span>Read full engineering note</span>
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
               </a>
@@ -393,12 +410,12 @@
         <div class="newsletter-box">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
-              <span class="eyebrow">Newsletter &amp; Playtests</span>
+              <span class="eyebrow">Transmission &amp; Private Playtests</span>
               <h2 id="newsletter-heading" class="h-sub mt-4" style="font-size: clamp(1.6rem, 3vw, 2.4rem);">
-                Follow development &amp; access private demos
+                Intercept Eclipse Protocol updates &amp; test builds
               </h2>
               <p class="mt-3 text-muted max-w-xl">
-                One concise dispatch per major milestone: devlog notes on The Mist Watchers, playtest invitations, and release dates. Zero spam.
+                One concise dispatch per milestone: devlog breakdowns on Eclipse Protocol, early access to our small companion games, and playtest invites. Zero spam.
               </p>
             </div>
             <div class="lg:col-span-6">
@@ -453,7 +470,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Independent game development studio based in Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Independent game studio in Aix-en-Provence crafting dystopian story games: one flagship title (Eclipse Protocol) in the spotlight with several games in production.
           </p>
           <div class="social-list mt-6" aria-label="Flexarion social channels">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Bluesky (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -464,6 +481,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on GitHub (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Reddit (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Flexarion on Fandom (new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -471,9 +492,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="../index.html">Home</a></li>
-            <li><a href="../studio.html">Studio</a></li>
             <li><a href="../games.html" aria-current="page">Games</a></li>
             <li><a href="../devlog.html">Devlog</a></li>
+            <li><a href="../studio.html">Studio</a></li>
             <li><a href="../faq.html">FAQ</a></li>
             <li><a href="../credits.html">Credits</a></li>
             <li><a href="../contact.html">Contact</a></li>
@@ -506,7 +527,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Independent game studio in Aix-en-Provence. All rights reserved.</p>
+        <p>© <span data-year>2026</span> Flexarion — Independent dystopian game studio in Aix-en-Provence. All rights reserved.</p>
         <a href="#top" class="back-to-top">
           <span>Back to top</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

@@ -4,41 +4,44 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <script>
-    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
+    (function(){var r=document.documentElement;r.classList.remove('no-js');r.classList.add('js');var m=window.matchMedia;if(!m||!m('(max-width:1023.98px),(hover:none) and (pointer:coarse)').matches){try{if(sessionStorage.getItem('flx-pt')){sessionStorage.removeItem('flx-pt');r.classList.add('pt-enter');}}catch(e){}}else{try{sessionStorage.removeItem('flx-pt');}catch(e){}}window.__flxFailsafe=setTimeout(function(){r.classList.add('anim-fallback');},2500);})();
   </script>
 
-  <title>Neon Calanques | Jeu vidéo Flexarion</title>
-  <meta name="description" content="Neon Calanques est un jeu d'action roguelite cel-shaded sous Unreal Engine 5 imaginé par Flexarion à Aix-en-Provence.">
+  <title>Protocole Éclipse | Jeu dystopique principal — Flexarion</title>
+  <meta name="description" content="Protocole Éclipse est le jeu dystopique principal de Flexarion (Godot 4.3, PC) : infiltration sous surveillance orbitale, piratage diégétique et choix irréversibles dans le Secteur-09.">
+  <meta name="keywords" content="dystopique, jeu d'histoire, jeu d'histoire dystopique, jeu narratif indépendant, Protocole Éclipse, Flexarion">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#090909">
-  <link rel="canonical" href="https://flexarion.timeoms.fr/games/neon-calanques.html">
-  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/neon-calanques.html">
-  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/neon-calanques.html">
-  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/neon-calanques.html">
+  <link rel="canonical" href="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="fr" href="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="en" href="https://flexarion.timeoms.fr/en/games/protocole-eclipse.html">
+  <link rel="alternate" hreflang="x-default" href="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
 
-  <meta property="og:url" content="https://flexarion.timeoms.fr/games/neon-calanques.html">
+  <meta property="og:url" content="https://flexarion.timeoms.fr/games/protocole-eclipse.html">
   <meta property="og:site_name" content="Flexarion">
-  <meta property="og:title" content="Neon Calanques | Jeu vidéo Flexarion">
-  <meta property="og:description" content="Neon Calanques est un jeu d'action roguelite cel-shaded sous Unreal Engine 5 imaginé par Flexarion à Aix-en-Provence.">
+  <meta property="og:title" content="Protocole Éclipse | Jeu dystopique principal — Flexarion">
+  <meta property="og:description" content="Protocole Éclipse est le jeu dystopique principal de Flexarion (Godot 4.3, PC) : infiltration sous surveillance orbitale, piratage diégétique et choix irréversibles dans le Secteur-09.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Neon Calanques — Jeu vidéo indépendant par Flexarion.">
+  <meta property="og:image:alt" content="Protocole Éclipse — Jeu dystopique indépendant par Flexarion.">
   <meta property="og:locale" content="fr_FR">
 
   <!-- Twitter / X Cards -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Neon Calanques | Jeu vidéo Flexarion">
-  <meta name="twitter:description" content="Neon Calanques est un jeu d'action roguelite cel-shaded sous Unreal Engine 5 imaginé par Flexarion à Aix-en-Provence.">
+  <meta name="twitter:title" content="Protocole Éclipse | Jeu dystopique principal — Flexarion">
+  <meta name="twitter:description" content="Protocole Éclipse est le jeu dystopique principal de Flexarion (Godot 4.3, PC) : infiltration sous surveillance orbitale, piratage diégétique et choix irréversibles dans le Secteur-09.">
   <meta name="twitter:image" content="https://flexarion.timeoms.fr/assets/images/og-image.jpg">
-  <meta name="twitter:image:alt" content="Neon Calanques — Jeu vidéo indépendant par Flexarion.">
+  <meta name="twitter:image:alt" content="Protocole Éclipse — Jeu dystopique indépendant par Flexarion.">
 
-  <!-- Style critique transition d'entrée (évite tout flash noir entre deux pages) -->
+  <!-- Style critique transition d'entrée desktop (évite tout flash noir entre deux pages) -->
   <style>
-    html.pt-enter{background-color:#ff5a1f}
-    html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
-    html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    @media (min-width:1024px){
+      html.pt-enter{background-color:#ff5a1f}
+      html.pt-enter .page-curtain{position:fixed;inset:0;z-index:150;display:grid;place-items:center;background:#ff5a1f;color:#090909;visibility:visible;transform:translateY(0%)}
+      html.pt-enter .page-curtain__label{font-family:'Space Grotesk',ui-sans-serif,system-ui,sans-serif;font-weight:700;font-size:clamp(1.5rem,4vw,3rem);letter-spacing:0.2em}
+    }
   </style>
 
   <!-- Icônes & Manifest -->
@@ -49,7 +52,7 @@
   <link rel="alternate" type="application/rss+xml" title="Flexarion Devlog (RSS)" href="https://flexarion.timeoms.fr/feed.xml">
 
   <!-- Bundle CSS unique compilé & minifié (avec cache-busting) -->
-  <link rel="stylesheet" href="../css/bundle.min.css?v=6f591ca8">
+  <link rel="stylesheet" href="../css/bundle.min.css?v=108b14ad">
 
   <!-- Polices Google Fonts (non-bloquant au rendu initial) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -63,14 +66,15 @@
     "@graph": [
       {
         "@type": "VideoGame",
-        "name": "Neon Calanques",
-        "url": "https://flexarion.timeoms.fr/games/neon-calanques.html",
-        "description": "Un roguelite nerveux en rendu cel-shaded sous Unreal Engine 5 dans une Marseille futuriste baignée de néons et de soleil méditerranéen.",
-        "genre": "Action roguelite",
-        "gamePlatform": ["PC", "Console"],
+        "name": "Protocole Éclipse",
+        "alternateName": "Eclipse Protocol",
+        "url": "https://flexarion.timeoms.fr/games/protocole-eclipse.html",
+        "description": "Thriller d'infiltration dystopique et narration systémique sur Godot 4.3 dans le Secteur-09, cité sous surveillance orbitale.",
+        "genre": "Infiltration dystopique & thriller narratif",
+        "gamePlatform": ["PC", "Windows", "Linux"],
         "applicationCategory": "Game",
-        "datePublished": "2028-05-20",
-        "releaseDate": "2028-05-20",
+        "datePublished": "2027-11-15",
+        "releaseDate": "2027-11-15",
         "author": { "@type": "Organization", "name": "Flexarion", "url": "https://flexarion.timeoms.fr/" },
         "inLanguage": "fr-FR"
       },
@@ -78,8 +82,8 @@
         "@type": "BreadcrumbList",
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://flexarion.timeoms.fr/" },
-          { "@type": "ListItem", "position": 2, "name": "Nos jeux", "item": "https://flexarion.timeoms.fr/games.html" },
-          { "@type": "ListItem", "position": 3, "name": "Neon Calanques", "item": "https://flexarion.timeoms.fr/games/neon-calanques.html" }
+          { "@type": "ListItem", "position": 2, "name": "Les jeux", "item": "https://flexarion.timeoms.fr/games.html" },
+          { "@type": "ListItem", "position": 3, "name": "Protocole Éclipse", "item": "https://flexarion.timeoms.fr/games/protocole-eclipse.html" }
         ]
       }
     ]
@@ -89,8 +93,8 @@
   <!-- Scripts différés -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="../js/config.js?v=36c787d5" defer></script>
-  <script src="../js/main.js?v=31c60520" defer></script>
+  <script src="../js/config.js?v=b8b926e7" defer></script>
+  <script src="../js/main.js?v=718b057e" defer></script>
   <script src="../js/animations.js?v=2db2a3f9" defer></script>
   <script src="../js/wishlist.js?v=4146dc19" defer></script>
   <script src="../js/lightbox.js?v=5e293a14" defer></script>
@@ -120,9 +124,9 @@
       <nav class="main-nav" aria-label="Navigation principale">
         <ul class="main-nav__list">
           <li><a href="../index.html" class="nav-link">Accueil</a></li>
-          <li><a href="../studio.html" class="nav-link">Le studio</a></li>
-          <li><a href="../games.html" class="nav-link" aria-current="page">Nos jeux</a></li>
+          <li><a href="../games.html" class="nav-link" aria-current="page">Les jeux</a></li>
           <li><a href="../devlog.html" class="nav-link">Devlog</a></li>
+          <li><a href="../studio.html" class="nav-link">Le studio</a></li>
           <li><a href="../faq.html" class="nav-link">FAQ</a></li>
           <li><a href="../contact.html" class="nav-link">Contact</a></li>
         </ul>
@@ -130,12 +134,12 @@
 
       <div class="flex items-center gap-3">
         <nav class="lang-switch" aria-label="Choix de la langue">
-          <a href="../games/neon-calanques.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="fr" hreflang="fr" aria-current="true">FR</a>
+          <a href="../games/protocole-eclipse.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="fr" hreflang="fr" aria-current="true">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../en/games/neon-calanques.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
+          <a href="../en/games/protocole-eclipse.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
         </nav>
         <a href="../contact.html" class="btn btn--small header-cta" data-magnetic>
-          <span>Parler d’un projet</span>
+          <span>Parler du projet</span>
           <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
         </a>
         <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu" aria-label="Ouvrir le menu">
@@ -152,9 +156,9 @@
     <nav aria-label="Navigation mobile">
       <ul class="mobile-menu__list">
         <li><a href="../index.html" class="mobile-menu__link" data-menu-item><span class="mono">01</span><span>Accueil</span></a></li>
-        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">02</span><span>Le studio</span></a></li>
-        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">03</span><span>Nos jeux</span></a></li>
-        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Devlog</span></a></li>
+        <li><a href="../games.html" class="mobile-menu__link" data-menu-item aria-current="page"><span class="mono">02</span><span>Les jeux</span></a></li>
+        <li><a href="../devlog.html" class="mobile-menu__link" data-menu-item><span class="mono">03</span><span>Devlog</span></a></li>
+        <li><a href="../studio.html" class="mobile-menu__link" data-menu-item><span class="mono">04</span><span>Le studio</span></a></li>
         <li><a href="../faq.html" class="mobile-menu__link" data-menu-item><span class="mono">05</span><span>FAQ</span></a></li>
         <li><a href="../credits.html" class="mobile-menu__link" data-menu-item><span class="mono">06</span><span>Crédits</span></a></li>
         <li><a href="../press.html" class="mobile-menu__link" data-menu-item><span class="mono">07</span><span>Press Kit</span></a></li>
@@ -164,13 +168,13 @@
     <div class="mobile-menu__footer">
       <div class="flex flex-wrap items-center justify-between gap-4">
         <div>
-          <p class="mono text-muted">Studio indépendant · Aix-en-Provence</p>
+          <p class="mono text-muted">Studio indépendant · Jeux d’histoire dystopiques · Aix-en-Provence</p>
           <a href="mailto:contact@flexarion.timeoms.fr" class="contact-email mt-2" data-email-link data-email-text>contact@flexarion.timeoms.fr</a>
         </div>
         <nav class="lang-switch" aria-label="Choix de la langue">
-          <a href="../games/neon-calanques.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="fr" hreflang="fr" aria-current="true">FR</a>
+          <a href="../games/protocole-eclipse.html" class="lang-switch__item font-bold text-[#FF5A1F]" lang="fr" hreflang="fr" aria-current="true">FR</a>
           <span class="lang-switch__sep" aria-hidden="true">|</span>
-          <a href="../en/games/neon-calanques.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
+          <a href="../en/games/protocole-eclipse.html" class="lang-switch__item" lang="en" hreflang="en">EN</a>
         </nav>
       </div>
       <div class="social-list">
@@ -178,6 +182,8 @@
             <a href="https://www.youtube.com/@FlexarionStudio" target="_blank" rel="noopener me" class="social-link" aria-label="YouTube de Flexarion (nouvel onglet)"><span>YouTube</span></a>
             <a href="https://flexarion.itch.io" target="_blank" rel="noopener me" class="social-link" aria-label="Itch.io de Flexarion (nouvel onglet)"><span>Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><span>GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><span>Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><span>Fandom</span></a>
       </div>
     </div>
   </div>
@@ -188,50 +194,61 @@
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
           <ol>
             <li><a href="../index.html">Accueil</a></li>
-            <li><a href="../games.html">Nos jeux</a></li>
-            <li><span aria-current="page">Neon Calanques</span></li>
+            <li><a href="../games.html">Les jeux</a></li>
+            <li><span aria-current="page">Protocole Éclipse</span></li>
           </ol>
         </nav>
 
         <h1 id="game-title" class="page-hero__title">
-          <span class="page-hero__kicker">FLX-02 · Prototype R&amp;D · Unreal Engine 5</span>
+          <span class="page-hero__kicker">FLX-01 · Jeu dystopique principal · Godot 4.3</span>
           <span class="page-hero__display">
-            <span class="split-word"><span>NEON</span></span>
-            <span class="split-word"><span class="text-ember">CALANQUES</span></span>
+            <span class="split-word"><span>PROTOCOLE</span></span>
+            <span class="split-word"><span class="text-ember">ÉCLIPSE</span></span>
           </span>
         </h1>
+
+        <div class="dossier-strip mt-8" data-hero-fade>
+          <span>Dossier : <strong>FLX-01</strong></span>
+          <span>Thème : <strong>Dystopie · Surveillance totale</strong></span>
+          <span>Échelle : <strong>Production phare (8–12 h)</strong></span>
+          <span>Fenêtre : <strong>T4 2027 · PC</strong></span>
+        </div>
       </div>
     </section>
 
     <hr class="rule">
 
+    <!-- ==================== PITCH & VISUEL ==================== -->
     <section class="section" aria-labelledby="pitch-heading">
       <div class="container-flx">
         <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
           <div class="lg:col-span-5">
             <figure class="media-frame aspect-[4/5]" data-mask-reveal>
-              <img src="../assets/images/games/projet-02.webp" width="800" height="1000" alt="Illustration de Neon Calanques" loading="eager">
-              <figcaption class="media-frame__caption tag">FLX-02 · Exploration future</figcaption>
+              <img src="../assets/images/games/projet-01.webp" width="800" height="1000" alt="Illustration dystopique de Protocole Éclipse, jeu principal de Flexarion" loading="eager">
+              <figcaption class="media-frame__caption tag">FLX-01 · Jeu principal</figcaption>
             </figure>
           </div>
 
           <div class="lg:col-span-7 prose-flx" data-reveal>
-            <span class="status status--soon">Exploration · Fenêtre 2028</span>
-            <h2 id="pitch-heading" class="h-sub mt-6">La nuit appartient aux audacieux</h2>
+            <div class="flex flex-wrap items-center gap-3">
+              <span class="status status--dev">En production · Sortie visée T4 2027</span>
+              <span class="badge-scale badge-scale--main">Jeu principal</span>
+            </div>
+            <h2 id="pitch-heading" class="h-sub mt-6">Quatre minutes par nuit où la cité oublie</h2>
             <p class="mt-4">
-              En 2094, les falaises blanches des calanques abritent des stations marémotrices et des viaducs suspendus au-dessus d’une Méditerranée luminescente. Quand un signal inconnu venu du large perturbe la grille énergétique du port, les coursiers solaires sont les seuls capables d’atteindre le cœur des récifs avant l’aube.
+              En 2089, la cité-dôme d’Aurelia vit sous l’ombre calibrée de <em>l’Éclipse</em> : un disque orbital qui régule artificiellement la lumière, la chaleur et les couvre-feux du Secteur-09. L’Autorité Centrale attribue à chaque habitant un Indice de Conformité actualisé en temps réel par des tours de balayage optique et des bornes biométriques.
             </p>
             <p>
-              Chaque run vous lance dans une ascension verticale nerveuse où la vitesse devient votre bouclier. Enchaînez glissades sur câbles, rebonds muraux et captures de créatures bioluminescentes pour transformer votre arsenal en plein combat et remonter jusqu’à l’origine de l’onde.
+              Vous incarnez <strong>Kaelen Varga</strong> (Matricule <code>09-441-K</code>), technicien de maintenance des relais optiques. En découvrant une faille logicielle qui plonge les serveurs dans un angle mort de quatre minutes à minuit, vous basculez dans la clandestinité : infiltrez les monolithes de contrôle, piratez la grille de surveillance et choisissez quels dossiers effacer avant le retour du jour artificiel.
             </p>
 
             <div class="mt-8 flex flex-wrap gap-4">
-              <button type="button" class="btn btn--primary" data-wishlist-btn="Neon Calanques" data-magnetic>
+              <button type="button" class="btn btn--primary" data-wishlist-btn="Protocole Éclipse" data-magnetic>
                 <span>Ajouter à la liste de souhaits Steam / Itch.io</span>
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
               </button>
-              <a href="../devlog.html#log-02" class="btn" data-magnetic>
-                <span>Lire le devlog cel-shading</span>
+              <a href="../devlog.html#log-01" class="btn" data-magnetic>
+                <span>Lire le devlog Godot 4.3</span>
               </a>
             </div>
           </div>
@@ -241,37 +258,39 @@
 
     <hr class="rule">
 
+    <!-- ==================== PILIERS DE GAMEPLAY ==================== -->
     <section class="section section--coal" aria-labelledby="pillars-heading">
       <div class="container-flx">
         <div class="section-head">
           <span class="eyebrow">01 / Piliers de gameplay</span>
           <h2 id="pillars-heading" class="h-section mt-4" data-split>
-            Cinétique, lumière et risque
+            Infiltrer, détourner, choisir
           </h2>
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-reveal-stagger>
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pilier 01 · Parkour solaire</span>
-            <h3 class="h-sub mt-3">Conserver l’élan</h3>
-            <p>Grappin magnétique, wall-run sur calcaire et surf sur câbles tendus : plus votre vitesse grimpe, plus vos capacités chargent rapidement.</p>
+            <span class="mono text-ember">Pilier 01 · Infiltration optique</span>
+            <h3 class="h-sub mt-3">Lire les angles morts</h3>
+            <p>Évitez des cônes de surveillance volumétriques projetés en temps réel, exploitez l’ombre portée des monolithes brutalistes et synchronisez vos traversées sur les 4 minutes d’occultation nocturne.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pilier 02 · Symbiose lumineuse</span>
-            <h3 class="h-sub mt-3">Apprivoiser les spectres</h3>
-            <p>Capturez des entités de néon en cours de run pour combiner leurs modificateurs élémentaires à vos attaques de mêlée et projectiles.</p>
+            <span class="mono text-ember">Pilier 02 · Piratage diégétique</span>
+            <h3 class="h-sub mt-3">Détourner la grille</h3>
+            <p>Connectez-vous directement aux bornes de l’Autorité pour usurper un matricule, aveugler un relais pendant dix secondes ou réacheminer un drone d’audit sans quitter l’action des yeux.</p>
           </article>
 
           <article class="value-card" data-reveal>
-            <span class="mono text-ember">Pilier 03 · Cycles jour/nuit</span>
-            <h3 class="h-sub mt-3">Une côte qui se métamorphose</h3>
-            <p>Les arènes basculent de l’éblouissement zénithal aux ombres électriques de minuit, modifiant les trajectoires ennemies et les raccourcis.</p>
+            <span class="mono text-ember">Pilier 03 · Conséquences systémiques</span>
+            <h3 class="h-sub mt-3">Le prix de la dissidence</h3>
+            <p>Chaque citoyen rayé des registres ou document diffusé modifie durablement le Secteur-09 : niveau d’alerte, patrouilles, messages de propagande et fins multiples.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- ==================== FICHE TECHNIQUE ==================== -->
     <section class="section" aria-labelledby="specs-heading">
       <div class="container-flx">
         <div class="section-head section-head--split">
@@ -282,7 +301,7 @@
             </h2>
           </div>
           <p class="lead" data-reveal>
-            Prototype actuellement exploré sur Unreal Engine 5 avec un shader cel-shaded à quantification nette de la lumière.
+            Développé sur Godot 4.3 avec un pipeline Forward+ optimisé pour maintenir 60 ips constants même dans les scènes saturées de projecteurs volumétriques.
           </p>
         </div>
 
@@ -290,22 +309,22 @@
           <div class="contact-card" data-reveal>
             <p class="mono text-ember">Informations de production</p>
             <dl class="specs-list">
-              <div class="specs-list__row"><dt>Moteur</dt><dd>Unreal Engine 5</dd></div>
-              <div class="specs-list__row"><dt>Fenêtre visée</dt><dd>2028 (post-FLX-01)</dd></div>
-              <div class="specs-list__row"><dt>Plateformes</dt><dd>PC, Consoles</dd></div>
-              <div class="specs-list__row"><dt>Langues</dt><dd>Français, Anglais</dd></div>
-              <div class="specs-list__row"><dt>Studio</dt><dd>Flexarion (Aix-en-Provence)</dd></div>
+              <div class="specs-list__row"><dt>Format</dt><dd>Jeu principal · Campagne solo (8–12 h)</dd></div>
+              <div class="specs-list__row"><dt>Moteur</dt><dd>Godot 4.3</dd></div>
+              <div class="specs-list__row"><dt>Fenêtre de sortie</dt><dd>T4 2027 (estimée)</dd></div>
+              <div class="specs-list__row"><dt>Plateformes</dt><dd>PC (Windows, Linux)</dd></div>
+              <div class="specs-list__row"><dt>Langues</dt><dd>Français, Anglais (voix &amp; textes)</dd></div>
             </dl>
           </div>
 
           <div class="contact-card" data-reveal>
             <p class="mono text-ember">Configuration PC minimale estimée</p>
             <dl class="specs-list">
-              <div class="specs-list__row"><dt>OS</dt><dd>Windows 10/11 64-bit</dd></div>
-              <div class="specs-list__row"><dt>Processeur</dt><dd>Intel Core i5-10400 / Ryzen 5 3600</dd></div>
-              <div class="specs-list__row"><dt>Mémoire</dt><dd>16 Go RAM</dd></div>
-              <div class="specs-list__row"><dt>Carte graphique</dt><dd>RTX 2060 / RX 5700 XT</dd></div>
-              <div class="specs-list__row"><dt>Stockage</dt><dd>12 Go SSD</dd></div>
+              <div class="specs-list__row"><dt>OS</dt><dd>Windows 10/11 64-bit · Ubuntu 22.04+</dd></div>
+              <div class="specs-list__row"><dt>Processeur</dt><dd>Intel Core i5-8400 / Ryzen 5 2600</dd></div>
+              <div class="specs-list__row"><dt>Mémoire</dt><dd>8 Go RAM</dd></div>
+              <div class="specs-list__row"><dt>Carte graphique</dt><dd>GTX 1060 6 Go / RX 580</dd></div>
+              <div class="specs-list__row"><dt>Stockage</dt><dd>6 Go d’espace libre (SSD recommandé)</dd></div>
             </dl>
           </div>
         </div>
@@ -325,37 +344,37 @@
         </div>
 
         <div class="grid gap-6 md:grid-cols-3" data-lightbox-gallery data-reveal-stagger>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx02-sormiou.svg" data-tag="Parkour · Calanques" data-title="Viaduc de Sormiou — Parkour zénithal" data-desc="Rendu cel-shaded à trois paliers opposant calcaire blanc aveuglant, ombres cobalt et câbles de glissade à haute vitesse." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx01-sector09.svg" data-tag="Environnement · Secteur-09" data-title="Secteur-09 — Balayage orbital sous l’Éclipse" data-desc="Monolithes brutalistes d’Aurelia balayés par les faisceaux de surveillance optiques pendant le cycle d’occultation artificielle." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../assets/images/previews/flx02-sormiou.svg" width="1200" height="750" alt="Viaduc de Sormiou — Parkour zénithal" loading="lazy">
+              <img src="../assets/images/previews/flx01-sector09.svg" width="1200" height="750" alt="Secteur-09 — Balayage orbital sous l’Éclipse" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Agrandir ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Parkour · Calanques</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Viaduc de Sormiou — Parkour zénithal</h3>
-              <p class="mt-2 text-sm text-muted">Rendu cel-shaded à trois paliers opposant calcaire blanc aveuglant, ombres cobalt et câbles de glissade à haute vitesse.</p>
+              <span class="mono text-ember">Environnement · Secteur-09</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Secteur-09 — Balayage orbital sous l’Éclipse</h3>
+              <p class="mt-2 text-sm text-muted">Monolithes brutalistes d’Aurelia balayés par les faisceaux de surveillance optiques pendant le cycle d’occultation artificielle.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx02-wisps.svg" data-tag="Combat · Symbiose" data-title="Spectres luminescents — Bestiaire cel-shaded" data-desc="Trois archétypes de créatures de néon capturables en plein combat pour modifier l’arsenal du coursier." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx01-terminal.svg" data-tag="Interface · Terminal diégétique" data-title="Console d’override — Indice de Conformité &amp; piratage" data-desc="Interface diégétique permettant d’intercepter les cônes optiques, de falsifier un matricule citoyen et de suivre le compte à rebours d’occultation." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../assets/images/previews/flx02-wisps.svg" width="1200" height="750" alt="Spectres luminescents — Bestiaire cel-shaded" loading="lazy">
+              <img src="../assets/images/previews/flx01-terminal.svg" width="1200" height="750" alt="Console d’override — Indice de Conformité &amp; piratage" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Agrandir ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Combat · Symbiose</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Spectres luminescents — Bestiaire cel-shaded</h3>
-              <p class="mt-2 text-sm text-muted">Trois archétypes de créatures de néon capturables en plein combat pour modifier l’arsenal du coursier.</p>
+              <span class="mono text-ember">Interface · Terminal diégétique</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Console d’override — Indice de Conformité & piratage</h3>
+              <p class="mt-2 text-sm text-muted">Interface diégétique permettant d’intercepter les cônes optiques, de falsifier un matricule citoyen et de suivre le compte à rebours d’occultation.</p>
             </div>
           </button>
-          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx02-harbor.svg" data-tag="Arène · Nocturne" data-title="Grille du Port — Arène nocturne" data-desc="Transition crépusculaire vers les balises HDR du port marémoteur, modifiant les raccourcis verticaux de l’arène." data-reveal>
+          <button type="button" class="gallery-thumb" data-lightbox-item data-src="../assets/images/previews/flx01-monolith.svg" data-tag="Infiltration · Fenêtre 03:59" data-title="Corridor des Relais — Traversée en angle mort" data-desc="Étude d’architecture et de lisibilité des silhouettes : faisceaux laser, ombres portées et zones d’ombre acoustique dans le tunnel des relais." data-reveal>
             <div class="gallery-thumb__media">
-              <img src="../assets/images/previews/flx02-harbor.svg" width="1200" height="750" alt="Grille du Port — Arène nocturne" loading="lazy">
+              <img src="../assets/images/previews/flx01-monolith.svg" width="1200" height="750" alt="Corridor des Relais — Traversée en angle mort" loading="lazy">
               <span class="gallery-thumb__zoom" aria-hidden="true">Agrandir ↗</span>
             </div>
             <div class="gallery-thumb__body">
-              <span class="mono text-ember">Arène · Nocturne</span>
-              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Grille du Port — Arène nocturne</h3>
-              <p class="mt-2 text-sm text-muted">Transition crépusculaire vers les balises HDR du port marémoteur, modifiant les raccourcis verticaux de l’arène.</p>
+              <span class="mono text-ember">Infiltration · Fenêtre 03:59</span>
+              <h3 class="h-sub mt-2" style="font-size: 1.15rem;">Corridor des Relais — Traversée en angle mort</h3>
+              <p class="mt-2 text-sm text-muted">Étude d’architecture et de lisibilité des silhouettes : faisceaux laser, ombres portées et zones d’ombre acoustique dans le tunnel des relais.</p>
             </div>
           </button>
         </div>
@@ -366,22 +385,40 @@
       <div class="container-flx">
         <div class="devlog-card" data-reveal>
           <div class="devlog-card__meta">
-            <span class="tag">FLX-02 · LOG #02</span>
+            <span class="tag">FLX-01 · LOG #01</span>
             <span class="eyebrow">Dernier journal de développement lié</span>
-            <time class="mono text-muted" datetime="2026-10-14">14 octobre 2026</time>
-            <span class="mono text-muted">Par Hugo Banti</span>
+            <time class="mono text-muted" datetime="2026-09-18">18 septembre 2026</time>
+            <span class="mono text-muted">Par Timéo Morsilli</span>
           </div>
           <div class="mt-5 grid gap-6 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-8">
-              <h2 id="related-devlog-heading" class="h-sub">Direction artistique : traduire la lumière des calanques méditerranéennes en rendu cell-shaded</h2>
-              <p class="mt-3 text-muted max-w-2xl">Neon Calanques : construction d’un pipeline cel-shaded dans Unreal Engine 5 mariant calcaire blanc éblouissant et néons synthétiques nocturnes.</p>
+              <h2 id="related-devlog-heading" class="h-sub">Cônes de surveillance volumétriques et angles morts dynamiques dans Godot 4.3</h2>
+              <p class="mt-3 text-muted max-w-2xl">Protocole Éclipse (jeu principal) : retour technique sur nos shaders de balayage optique, l’occlusion temps réel derrière les monolithes et le cycle d’occultation nocturne à 60 ips.</p>
             </div>
             <div class="lg:col-span-4 lg:flex lg:justify-end">
-              <a href="../devlog.html#log-02" class="btn" data-magnetic>
+              <a href="../devlog.html#log-01" class="btn" data-magnetic>
                 <span>Lire l’article complet</span>
                 <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
               </a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ==================== LIEN VERS LES PETITS JEUX ==================== -->
+    <section class="section section--tight" aria-labelledby="companion-heading">
+      <div class="container-flx">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">Même univers · Formats courts</span>
+            <h2 id="companion-heading" class="h-sub mt-3">Explorer les petits jeux liés au Secteur-09</h2>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <a href="signal-mort.html" class="btn btn--small">FLX-02 · Signal Mort (Arcade)</a>
+            <a href="registre-404.html" class="btn btn--small">FLX-03 · Registre 404 (Puzzle)</a>
           </div>
         </div>
       </div>
@@ -394,12 +431,12 @@
         <div class="newsletter-box">
           <div class="grid gap-8 lg:grid-cols-12 lg:items-center">
             <div class="lg:col-span-6">
-              <span class="eyebrow">Infolettre &amp; Playtests</span>
+              <span class="eyebrow">Canal crypté &amp; Playtests privés</span>
               <h2 id="newsletter-heading" class="h-sub mt-4" style="font-size: clamp(1.6rem, 3vw, 2.4rem);">
-                Suivre le développement &amp; accéder aux démos privées
+                Suivre Protocole Éclipse &amp; accéder aux démos privées
               </h2>
               <p class="mt-3 text-muted max-w-xl">
-                Un message par jalon majeur : notes de devlog sur Les Veilleurs de Brume, invitations aux playtests privés et dates d’annonce. Zéro spam.
+                Une transmission par jalon majeur : coulisses techniques de Protocole Éclipse, accès anticipé à nos petits jeux compagnons et invitations aux playtests. Zéro spam.
               </p>
             </div>
             <div class="lg:col-span-6">
@@ -454,7 +491,7 @@
             <span>FLEXARION</span>
           </a>
           <p class="mt-4 text-muted max-w-xs">
-            Studio indépendant de développement et création de jeux vidéo basé à Aix-en-Provence, Provence-Alpes-Côte d’Azur, France.
+            Studio indépendant à Aix-en-Provence spécialisé dans le jeu d’histoire dystopique : un gros jeu phare (Protocole Éclipse) mis en avant et plusieurs titres en production.
           </p>
           <div class="social-list mt-6" aria-label="Réseaux sociaux de Flexarion">
             <a href="https://bsky.app/profile/flexarion-studio.bsky.social" target="_blank" rel="noopener me" class="social-link" aria-label="Bluesky de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 10.8C10.2 7.5 6.4 4.5 4.2 5.7c-1.8 1-1.3 5.2-.7 6.8.7 2 2.9 2.6 4.9 2.3-2.6.4-4.7 1.8-2.4 4.7 2.2 2.7 5-1.1 6-3.7 1 2.6 3.8 6.4 6 3.7 2.3-2.9.2-4.3-2.4-4.7 2 .3 4.2-.3 4.9-2.3.6-1.6 1.1-5.8-.7-6.8-2.2-1.2-6 1.8-7.8 5.1Z"/></svg>
@@ -465,6 +502,10 @@
               <span class="sr-only">Itch.io</span></a>
             <a href="https://github.com/flexarion-studio" target="_blank" rel="noopener me" class="social-link" aria-label="GitHub de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>
               <span class="sr-only">GitHub</span></a>
+            <a href="https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC" target="_blank" rel="noopener me" class="social-link" aria-label="Reddit de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><ellipse cx="12" cy="14" rx="7.5" ry="5.5"/><path d="M12 8.5 13.5 4l3.5.8"/><circle cx="18" cy="5" r="1.2" fill="currentColor" stroke="none"/><circle cx="9.2" cy="13.2" r="1" fill="currentColor" stroke="none"/><circle cx="14.8" cy="13.2" r="1" fill="currentColor" stroke="none"/><path d="M9.5 16.2c1.5 1 3.5 1 5 0"/></svg>
+              <span class="sr-only">Reddit</span></a>
+            <a href="https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki" target="_blank" rel="noopener me" class="social-link" aria-label="Fandom de Flexarion (nouvel onglet)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5Z"/></svg>
+              <span class="sr-only">Fandom</span></a>
           </div>
         </div>
 
@@ -472,9 +513,9 @@
           <h2 class="footer-title">Navigation</h2>
           <ul class="footer-links">
             <li><a href="../index.html">Accueil</a></li>
-            <li><a href="../studio.html">Le studio</a></li>
-            <li><a href="../games.html" aria-current="page">Nos jeux</a></li>
+            <li><a href="../games.html" aria-current="page">Les jeux</a></li>
             <li><a href="../devlog.html">Devlog</a></li>
+            <li><a href="../studio.html">Le studio</a></li>
             <li><a href="../faq.html">FAQ</a></li>
             <li><a href="../credits.html">Crédits</a></li>
             <li><a href="../contact.html">Contact</a></li>
@@ -507,7 +548,7 @@
       <span class="footer-wordmark" aria-hidden="true">FLEXARION</span>
 
       <div class="footer-bottom">
-        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo à Aix-en-Provence. Tous droits réservés.</p>
+        <p>© <span data-year>2026</span> Flexarion — Studio indépendant de jeux vidéo dystopiques à Aix-en-Provence. Tous droits réservés.</p>
         <a href="#top" class="back-to-top">
           <span>Haut de page</span>
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>

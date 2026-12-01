@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Console d'override — Indice de Conformité et piratage">
+  <rect width="1200" height="750" fill="#090909"/>
+  <rect x="44" y="44" width="1112" height="662" rx="16" fill="#111111" stroke="#F4F2ED" stroke-opacity="0.22" stroke-width="2"/>
+  <!-- Top terminal bar -->
+  <rect x="44" y="44" width="1112" height="58" rx="16" fill="#181818"/>
+  <line x1="44" y1="102" x2="1156" y2="102" stroke="#F4F2ED" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="80" cy="73" r="6" fill="#FF5A1F"/>
+  <text x="102" y="79" fill="#F4F2ED" font-family="monospace" font-size="18" letter-spacing="3">AUTORITÉ CENTRALE // TERMINAL D’OVERRIDE v4.3</text>
+  <text x="902" y="79" fill="#FF5A1F" font-family="monospace" font-size="18" letter-spacing="2">BLACKOUT 03:42</text>
+  <!-- Left radar & cone panel -->
+  <rect x="78" y="136" width="490" height="534" rx="12" fill="#0b0b0b" stroke="#F4F2ED" stroke-opacity="0.14"/>
+  <circle cx="323" cy="395" r="185" fill="none" stroke="#F4F2ED" stroke-opacity="0.15" stroke-width="1.5"/>
+  <circle cx="323" cy="395" r="125" fill="none" stroke="#F4F2ED" stroke-opacity="0.12" stroke-dasharray="6 6"/>
+  <circle cx="323" cy="395" r="65" fill="none" stroke="#FF5A1F" stroke-opacity="0.35"/>
+  <line x1="138" y1="395" x2="508" y2="395" stroke="#F4F2ED" stroke-opacity="0.12"/>
+  <line x1="323" y1="210" x2="323" y2="580" stroke="#F4F2ED" stroke-opacity="0.12"/>
+  <!-- Sweeping detection cone -->
+  <path d="M323 395 L465 270 A185 185 0 0 1 505 420 Z" fill="#FF5A1F" fill-opacity="0.28" stroke="#FF5A1F" stroke-width="2"/>
+  <circle cx="323" cy="395" r="7" fill="#FF5A1F"/>
+  <circle cx="242" cy="335" r="8" fill="#F4F2ED"/>
+  <circle cx="242" cy="335" r="18" fill="none" stroke="#F4F2ED" stroke-opacity="0.45" stroke-dasharray="4 4"/>
+  <text x="104" y="176" fill="#A3A3A3" font-family="monospace" font-size="16" letter-spacing="2">BALAYAGE OPTIQUE · SECTEUR 09-B</text>
+  <text x="104" y="642" fill="#FF5A1F" font-family="monospace" font-size="15" letter-spacing="2">CIBLE : 09-441-K // ANGLE MORT CONFIRMÉ</text>
+  <!-- Right dossier panel -->
+  <rect x="602" y="136" width="520" height="250" rx="12" fill="#0b0b0b" stroke="#F4F2ED" stroke-opacity="0.14"/>
+  <text x="632" y="178" fill="#FF5A1F" font-family="monospace" font-size="16" letter-spacing="3">DOSSIER CITOYEN // REQUÊTE</text>
+  <text x="632" y="220" fill="#F4F2ED" font-family="monospace" font-size="22" letter-spacing="2">MATRICULE : 09-441-K</text>
+  <text x="632" y="256" fill="#A3A3A3" font-family="monospace" font-size="16">AFFECTATION : RELAIS OPTIQUES NORD</text>
+  <text x="632" y="294" fill="#A3A3A3" font-family="monospace" font-size="16">INDICE DE CONFORMITÉ : 41 % [ANOMALIE]</text>
+  <rect x="632" y="318" width="460" height="14" rx="7" fill="#1c1c1c"/>
+  <rect x="632" y="318" width="188" height="14" rx="7" fill="#FF5A1F"/>
+  <rect x="632" y="350" width="210" height="14" fill="#F4F2ED" fill-opacity="0.14"/>
+  <rect x="858" y="350" width="140" height="14" fill="#FF5A1F" fill-opacity="0.35"/>
+  <!-- Bottom command & waveform panel -->
+  <rect x="602" y="414" width="520" height="256" rx="12" fill="#0b0b0b" stroke="#FF5A1F" stroke-opacity="0.45"/>
+  <text x="632" y="454" fill="#F4F2ED" font-family="monospace" font-size="16" letter-spacing="3">INJECTION DE TÉLÉMÉTRIE // OVERRIDE</text>
+  <polyline points="632,545 675,545 698,495 724,585 752,515 782,560 818,545 860,545 884,485 914,595 944,520 975,555 1010,545 1090,545" fill="none" stroke="#FF5A1F" stroke-width="3"/>
+  <rect x="632" y="608" width="215" height="38" rx="6" fill="#FF5A1F"/>
+  <text x="658" y="633" fill="#090909" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="2">EFFACER DOSSIER</text>
+  <rect x="866" y="608" width="224" height="38" rx="6" fill="none" stroke="#F4F2ED" stroke-opacity="0.45"/>
+  <text x="892" y="633" fill="#F4F2ED" font-family="monospace" font-size="15" letter-spacing="2">DÉROUTER RELAIS</text>
+</svg>

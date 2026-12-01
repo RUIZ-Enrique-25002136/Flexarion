@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Couloir de Purge — Injection de paquet rebelle">
+  <defs>
+    <radialGradient id="pulseCore" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#7C4DFF" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#7C4DFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#090909"/>
+  <rect width="1200" height="750" fill="url(#pulseCore)"/>
+  <!-- Nested fiber-optic corridor frames -->
+  <g fill="none" stroke="#7C4DFF" stroke-width="2">
+    <rect x="110" y="75" width="980" height="600" stroke-opacity="0.28"/>
+    <rect x="210" y="135" width="780" height="480" stroke-opacity="0.4"/>
+    <rect x="305" y="195" width="590" height="360" stroke-opacity="0.55"/>
+    <rect x="395" y="250" width="410" height="250" stroke-opacity="0.72"/>
+    <rect x="475" y="300" width="250" height="150" stroke-opacity="0.9"/>
+    <rect x="545" y="342" width="110" height="66" stroke="#FF5A1F" stroke-width="2.5"/>
+  </g>
+  <!-- Closing firewall barrier -->
+  <rect x="395" y="250" width="160" height="250" fill="#FF5A1F" fill-opacity="0.16" stroke="#FF5A1F" stroke-width="2"/>
+  <!-- Rogue packet trail -->
+  <polyline points="600,675 635,540 570,455 612,385 600,375" fill="none" stroke="#F4F2ED" stroke-width="3"/>
+  <polygon points="600,360 614,386 586,386" fill="#FF5A1F"/>
+  <text x="56" y="64" fill="#A3A3A3" font-family="monospace" font-size="20" letter-spacing="4">FLX-02 // SIGNAL MORT · COULOIR DE PURGE</text>
+  <text x="905" y="64" fill="#7C4DFF" font-family="monospace" font-size="18" letter-spacing="3">PETIT JEU · ARCADE</text>
+  <text x="56" y="712" fill="#FF5A1F" font-family="monospace" font-size="16" letter-spacing="2">PAQUET REBELLE : 04/06 EXFILTRÉS · DÉCONNEXION DANS 18.4S</text>
+</svg>

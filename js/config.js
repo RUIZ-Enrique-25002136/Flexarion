@@ -4,12 +4,12 @@
  * ============================================================================
  */
 window.FLEXARION_CONFIG = Object.freeze({
-  "version": "1.2.0",
+  "version": "1.3.0",
   "siteUrl": "https://flexarion.timeoms.fr",
   "demoMode": true,
   "studio": {
     "name": "Flexarion",
-    "activity": "Studio indépendant de développement et de création de jeux vidéo",
+    "activity": "Studio indépendant spécialisé dans le jeu d'histoire dystopique — un gros jeu phare (Protocole Éclipse) mis en avant et plusieurs titres en production",
     "city": "Aix-en-Provence",
     "department": "Bouches-du-Rhône",
     "region": "Provence-Alpes-Côte d'Azur",
@@ -39,6 +39,14 @@ window.FLEXARION_CONFIG = Object.freeze({
     "github": {
       "label": "GitHub",
       "url": "https://github.com/flexarion-studio"
+    },
+    "reddit": {
+      "label": "Reddit",
+      "url": "https://www.reddit.com/r/aixflexarion/s/Jn42KbPToC"
+    },
+    "fandom": {
+      "label": "Fandom",
+      "url": "https://flexarion-games.fandom.com/wiki/Flexarion-games_Wiki"
     }
   },
   "team": {
@@ -62,40 +70,40 @@ window.FLEXARION_CONFIG = Object.freeze({
     {
       "code": "FLX-01",
       "id": "projet-01",
-      "name": "Les Veilleurs de Brume",
+      "name": "Protocole Éclipse",
       "status": "dev",
-      "genre": "Aventure narrative",
+      "genre": "Jeu d'histoire dystopique & infiltration",
       "platforms": [
         "PC"
       ],
       "releaseDate": "2027-11-15",
-      "detailUrl": "games/les-veilleurs-de-brume.html"
+      "detailUrl": "games/protocole-eclipse.html"
     },
     {
       "code": "FLX-02",
       "id": "projet-02",
-      "name": "Neon Calanques",
-      "status": "soon",
-      "genre": "Action roguelite",
+      "name": "Signal Mort",
+      "status": "dev",
+      "genre": "Infiltration dystopique arcade & histoire courte",
       "platforms": [
         "PC",
-        "Console"
+        "Web"
       ],
-      "releaseDate": "2028-05-20",
-      "detailUrl": "games/neon-calanques.html"
+      "releaseDate": "2027-06-20",
+      "detailUrl": "games/signal-mort.html"
     },
     {
       "code": "FLX-03",
       "id": "projet-03",
-      "name": "Lisière",
-      "status": "soon",
-      "genre": "Puzzle contemplatif",
+      "name": "Registre 404",
+      "status": "dev",
+      "genre": "Jeu d'histoire dystopique court & audit sonore",
       "platforms": [
         "PC",
         "Mobile"
       ],
-      "releaseDate": "2028-09-10",
-      "detailUrl": "games/lisiere.html"
+      "releaseDate": "2028-03-10",
+      "detailUrl": "games/registre-404.html"
     }
   ]
 });

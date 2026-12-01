@@ -1549,3 +1549,95 @@ dialog.flx-lightbox::backdrop {
   align-items: center;
   gap: 0.6rem;
 }
+
+/* 19. ACCENTS DYSTOPIQUES & TÉLÉMÉTRIE ==================================== */
+.hero__overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(244, 242, 237, 0.03) 0px,
+    rgba(244, 242, 237, 0.03) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.signal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(255, 90, 31, 0.45);
+  border-radius: 999px;
+  background: rgba(9, 9, 9, 0.72);
+  color: var(--c-bone);
+  font-family: var(--f-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.signal-pill__dot {
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--c-ember);
+  box-shadow: 0 0 10px var(--c-ember);
+  animation: flx-signal-pulse 2.2s ease-in-out infinite;
+}
+@keyframes flx-signal-pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.85); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .signal-pill__dot { animation: none; }
+}
+
+.dossier-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.75rem;
+  padding: 0.9rem 1.25rem;
+  border: 1px solid var(--c-line-strong);
+  border-left: 3px solid var(--c-ember);
+  border-radius: 0.75rem;
+  background: rgba(244, 242, 237, 0.025);
+  font-family: var(--f-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--c-ash-light);
+}
+.dossier-strip strong { color: var(--c-bone); font-weight: 500; }
+
+.game-card--featured {
+  border-color: rgba(255, 90, 31, 0.42);
+  background: linear-gradient(160deg, rgba(255, 90, 31, 0.07), var(--c-coal) 48%);
+}
+.game-card--featured:hover,
+.game-card--featured:focus-within {
+  border-color: var(--c-ember);
+}
+
+.badge-scale {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.32rem 0.72rem;
+  border-radius: 999px;
+  font-family: var(--f-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  border: 1px solid rgba(124, 77, 255, 0.45);
+  background: rgba(124, 77, 255, 0.14);
+  color: var(--c-bone);
+}
+.badge-scale--main {
+  border-color: rgba(255, 90, 31, 0.55);
+  background: rgba(255, 90, 31, 0.18);
+  color: var(--c-bone);
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Corridor des Relais — Traversée en angle mort">
+  <defs>
+    <linearGradient id="hall" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#090909"/>
+      <stop offset="50%" stop-color="#171717"/>
+      <stop offset="100%" stop-color="#090909"/>
+    </linearGradient>
+    <radialGradient id="exitGlow" cx="50%" cy="46%" r="32%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.6"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090909" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#hall)"/>
+  <rect width="1200" height="750" fill="url(#exitGlow)"/>
+  <!-- Brutalist nested concrete arches -->
+  <g fill="none" stroke="#F4F2ED" stroke-opacity="0.22" stroke-width="2">
+    <path d="M120 750 V120 H1080 V750"/>
+    <path d="M240 750 V195 H960 V750"/>
+    <path d="M350 750 V260 H850 V750"/>
+    <path d="M445 750 V315 H755 V750"/>
+    <path d="M520 750 V355 H680 V750"/>
+  </g>
+  <!-- Perspective floor & walls -->
+  <g stroke="#F4F2ED" stroke-opacity="0.16" stroke-width="1.5">
+    <line x1="0" y1="750" x2="520" y2="540"/>
+    <line x1="1200" y1="750" x2="680" y2="540"/>
+    <line x1="0" y1="0" x2="520" y2="355"/>
+    <line x1="1200" y1="0" x2="680" y2="355"/>
+  </g>
+  <!-- Laser tripwires -->
+  <g stroke="#FF5A1F" stroke-width="2.5" stroke-opacity="0.85">
+    <line x1="240" y1="420" x2="960" y2="510"/>
+    <line x1="350" y1="520" x2="850" y2="395"/>
+    <line x1="445" y1="460" x2="755" y2="490" stroke-dasharray="10 8"/>
+  </g>
+  <!-- Shadow pocket & operative silhouette -->
+  <polygon points="120,750 240,620 420,620 340,750" fill="#050505" opacity="0.9"/>
+  <circle cx="295" cy="560" r="16" fill="#090909" stroke="#F4F2ED" stroke-opacity="0.55" stroke-width="2"/>
+  <path d="M270 645 L282 580 H312 L322 645 Z" fill="#090909" stroke="#F4F2ED" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="295" cy="596" r="4" fill="#FF5A1F"/>
+  <!-- Exit portal -->
+  <rect x="572" y="395" width="56" height="145" fill="#FF5A1F" fill-opacity="0.22" stroke="#FF5A1F" stroke-width="2"/>
+  <text x="56" y="72" fill="#A3A3A3" font-family="monospace" font-size="20" letter-spacing="4">FLX-01 // CORRIDOR DES RELAIS · ANGLE MORT</text>
+  <text x="955" y="72" fill="#FF5A1F" font-family="monospace" font-size="20" letter-spacing="3">T-03:59</text>
+</svg>
